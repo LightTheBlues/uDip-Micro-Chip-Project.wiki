@@ -4,7 +4,15 @@ Your team's submission should include the following.
 
 # Project/Product Title
 ##  Team Info: (Yeongwoong)
-Include team's name, team members' names.
+-----
+### Team name: μdip [micro-dip]
+------
+### Team members
+- Andrew DiFranco
+- Bryan Marquez
+- SeungJun Ryu
+- Yeongwoong Choi
+- Zhi Yong Li
 
 ## Vision Statement: (Yeongwoong)
 Summarize your project in a few sentences.
