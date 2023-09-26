@@ -33,12 +33,12 @@ Key use-cases You don't need to write a long list of use-cases; instead we want 
 
 ## Architecture: (Andrew)
 Describe the major packages, components, and your proposed deployment methodology. Include a listing of Frameworks, libraries, tools, etc. you plan to use.
-The project centers around creating executables specifically for the dsPIC33CK256MP508 Digital Signal Processor. Special considerations must be made to account for the computationally low performance of the DSP.
-### DSP specs:
+The project centers around creating executables specifically for the dsPIC33CK256MP508 Digital Signal Controller. Special considerations must be made to account for the computationally low performance of the DSC.
+### DSC specs:
 * 256 KBytes Flash
 * 24 KBytes Data SRAM
 * 16x 16 bit registers
-Firmware will be written to the DSP via a USB input on the dsPIC33C Touch-CAN-LIN Curiosity Development board. All code will be in C or Assembly using MPLAB X Integrated Development Environment to create new functions and MPLAB XC Compiler to “bake” these commands into the DSP. We will be using a variety of Microchip Libraries that deal with facilitating CAN 2.0 communication between any broadcasting node within the network.
+Firmware will be written to the DSC via a USB input on the dsPIC33C Touch-CAN-LIN Curiosity Development board. All code will be in C or assembly using MPLAB X Integrated Development Environment to create new functions and MPLAB XC Compiler to “bake” these commands into the DSC. We will be using a variety of Microchip Libraries that deal with facilitating CAN 2.0 communication between any broadcasting node within the network.
 ### Implementation:
 CAN 2.0 protocol was chosen over the newer CAN-FD because the dsPIC33EV LIN-CAN starter kit we will be learning from can only recognize 2.0 procedure, allowing us the option to connect both the curiosity development board and the starter kit if we so choose. Hence, Standard (11 bit) and Extended (29 bit) CAN frames will be the only protocols employed when sending/ receiving data.
 ### General CAN 2.0 Frame Format
