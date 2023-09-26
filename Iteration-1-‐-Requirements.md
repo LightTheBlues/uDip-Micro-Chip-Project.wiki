@@ -15,7 +15,11 @@ Your team's submission should include the following.
 - Zhi Yong Li
 
 ## Vision Statement: (Yeongwoong)
-Summarize your project in a few sentences.
+This project is aimed at implementing advanced programs, which are for the dsPIC33CK256MP508 - Digital Signal Processor and meet the requisites of Microchip.
+
+The main purposes are to learn fundamental skills for understanding the microcontroller and its protocol, to acquire principles of embedded system, and to rectify the codes which can result in misbehavior.
+
+As goals which are given by Microchip can vary according to progress on the project, implementing codes related with CAN protocol on the microcontroller and testing it are crucial and initial goals.
 
 ## Feature List: (Bryan)
 List the features of final product. If the project/product is in an area that is something not common knowledge, include a Domain # # Analysis along with your features -- [Some details here](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml#domain-modeling).
