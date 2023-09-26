@@ -21,9 +21,7 @@ The main purposes are to learn fundamental skills for understanding the microcon
 
 As goals which are given by Microchip can vary according to progress on the project, implementing codes related with CAN protocol on the microcontroller and testing it are crucial and initial goals.
 
-## Feature List: (Bryan)
-*List the features of final product. If the project/product is in an area that is something not common knowledge, include a Domain # # Analysis along with your features -- [Some details here](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml#domain-modeling).*
-
+## Feature List: 
 * Showcase the message transmission and reception capabilities of the sPIC33C Digital Signal Controller.
 * Demonstrate functional message filtering and masking so that messages are accepted and rejected based on their ID.
 * Accurate timing configuration to ensure synchronized bus communication.
