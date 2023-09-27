@@ -1,4 +1,3 @@
-
 # Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
 # Team Info:
 
@@ -19,10 +18,23 @@ The main purposes are to learn fundamental skills for understanding the microcon
 As goals which are given by Microchip can vary according to progress on the project, implementing codes related with CAN protocol on the microcontroller and testing it are crucial and initial goals.
 
 ## Feature List: 
-* Showcase the message transmission and reception capabilities of the sPIC33C Digital Signal Controller.
-* Demonstrate functional message filtering and masking so that messages are accepted and rejected based on their ID.
-* Accurate timing configuration to ensure synchronized bus communication.
-* Included simulations to demonstrate CAN functionality to send and receive messages with different IDs and data, handle collisions, and handle message errors.
+* End-of-project deliverables:
+     * Presentation to demonstrate CAN firmware on the Touch-CAN-LIN curiosity development board
+     * Analysis document
+     * Design document
+     * Installation instructions
+     * User manual
+* Implementation:
+     * Run demonstration on the dsPIC33EV 5V CAN-LIN STARTER KIT
+     * CAN-FD protocols on curiosity
+     * CAN 2.0 protocols on curiosity
+     * Masking and filtering of message IDs
+     * Sending and receiving capabilities for various message types between curiosity and starter
+     * Collision detection and handling of arbitration 
+* Possible project expansions:
+     * Can sniffer
+     * Connection between boards to simulate a CAN bus network
+     * Graphical user interface that shows active registers (represented by 4 LED’s)
 
 ## UML Use Case Diagram: 
 
