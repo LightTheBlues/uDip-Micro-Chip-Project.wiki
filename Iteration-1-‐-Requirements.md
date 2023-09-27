@@ -28,10 +28,9 @@ As goals which are given by Microchip can vary according to progress on the proj
 * Accurate timing configuration to ensure synchronized bus communication.
 * Included simulations to demonstrate CAN functionality to send and receive messages with different IDs and data, handle collisions, and handle message errors.
 
-## UML Use Case Diagram: (Leo)
-Draw your system's use case model and include here.
+## UML Use Case Diagram: 
+
 ![Iteration_1 drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/846e696d-9533-4326-89a0-666e793170e9)
-* [Example](http://agilemodeling.com/artifacts/useCaseDiagram.htm)
 
 ## UI Sketches: (Jun) //Ask if we need UI
  In this project the main tasks are to establish CAN communication between nodules/ separate CAN interfaces. A possible GUI can be added to highlight which registers are active, the GUI being represented by a series of 4 LED's connected to the boards. The User Interface would likely be in a form of user manual, giving instructions on how to set up the DSC and interpret the GUI we create.
