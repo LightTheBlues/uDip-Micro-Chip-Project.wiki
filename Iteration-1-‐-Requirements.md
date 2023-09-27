@@ -45,10 +45,3 @@ CAN 2.0 protocol was chosen over the newer CAN-FD because the dsPIC33EV LIN-CAN 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/CAN-Frame_mit_Pegeln_mit_Stuffbits.svg/2880px-CAN-Frame_mit_Pegeln_mit_Stuffbits.svg.png)
 
 
-While no code is required for this submission, you should be downloading and installing various frameworks you have not used before, reading the documentation on how to use those frameworks, installing, running, and playing with provided demo examples, etc. You are also encouraged to develop one-off prototypes if you need to check feasibility of a design idea.
-If your project is a variation on an existing application, mention somewhere the application and describe how you plan to make your project different.
-Make sure you have been thorough in your requirements. Some common incompletenesses include:
-
-Your overview is incredibly vague and lacks concrete features or requirements that show you put some real time into thinking about your design.
-Features apparent from the vision statement and UI sketches are missing from the feature list, or key features are not appearing in any UI sketch.
-An important sequence of actions is not made clear in either UI sketches or a use-case.
