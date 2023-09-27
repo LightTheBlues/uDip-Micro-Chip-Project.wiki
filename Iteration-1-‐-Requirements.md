@@ -3,18 +3,18 @@ In this iteration you need to give the requirements your project should meet, an
 Your team's submission should include the following.
 
 # Project/Product Title
-##  Team Info: (Yeongwoong)
+##  Team Info:
 -----
-### Team name: μdip [micro-dip]
+# Team name: μdip [micro-dip]
 ------
-### Team members
+# Team members
 - Andrew DiFranco
 - Bryan Marquez
 - SeungJun Ryu
 - Yeongwoong Choi
 - Zhi Yong Li
 
-## Vision Statement: (Yeongwoong)
+## Vision Statement:
 This project is aimed at implementing advanced programs, which are for the dsPIC33CK256MP508 - Digital Signal Processor and meet the requisites of Microchip.
 
 The main purposes are to learn fundamental skills for understanding the microcontroller and its protocol, to acquire principles of embedded system, and to rectify the codes which can result in misbehavior.
