@@ -6,9 +6,9 @@ Your team's submission should include the following.
 # Project/Product Title
 ##  Team Info:
 -----
-# Team name: μdip [micro-dip]
+## Team name: μdip [micro-dip]
 ------
-# Team members
+## Team members
 - Andrew DiFranco
 - Bryan Marquez
 - SeungJun Ryu
