@@ -28,10 +28,10 @@ As goals which are given by Microchip can vary according to progress on the proj
 
 ![Iteration_1 drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/846e696d-9533-4326-89a0-666e793170e9)
 
-## UI Sketches: (Jun) //Ask if we need UI
+## UI Sketches:
  In this project the main tasks are to establish CAN communication between nodules/ separate CAN interfaces. A possible GUI can be added to highlight which registers are active, the GUI being represented by a series of 4 LED's connected to the boards. The User Interface would likely be in a form of user manual, giving instructions on how to set up the DSC and interpret the GUI we create.
 
-## Architecture: (Andrew)
+## Architecture:
 Describe the major packages, components, and your proposed deployment methodology. Include a listing of Frameworks, libraries, tools, etc. you plan to use.
 The project centers around creating executables specifically for the dsPIC33CK256MP508 Digital Signal Controller. Special considerations must be made to account for the computationally low performance of the DSC.
 ### DSC specs:
