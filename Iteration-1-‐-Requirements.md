@@ -35,9 +35,6 @@ Draw your system's use case model and include here.
 ## UI Sketches: (Jun) //Ask if we need UI
  In this project the main tasks are to establish CAN communication between nodules/ separate CAN interfaces. A possible GUI can be added to highlight which registers are active, the GUI being represented by a series of 4 LED's connected to the boards. The User Interface would likely be in a form of user manual, giving instructions on how to set up the DSC and interpret the GUI we create.
 
-* [Draw.io Tool](https://app.diagrams.net/)
-* [Example](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
-
 ## Architecture: (Andrew)
 Describe the major packages, components, and your proposed deployment methodology. Include a listing of Frameworks, libraries, tools, etc. you plan to use.
 The project centers around creating executables specifically for the dsPIC33CK256MP508 Digital Signal Controller. Special considerations must be made to account for the computationally low performance of the DSC.
