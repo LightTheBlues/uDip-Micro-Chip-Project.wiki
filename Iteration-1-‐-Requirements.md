@@ -5,16 +5,16 @@ Your team's submission should include the following.
 
 # Project/Product Title
 ##  Team Info:
------
-* Team name: μdip [micro-dip]
-------
-## Team members
+
+# Team name: μdip [micro-dip]
+
+# Team members
 - Andrew DiFranco
 - Bryan Marquez
 - SeungJun Ryu
 - Yeongwoong Choi
 - Zhi Yong Li
-
+------
 ## Vision Statement:
 This project is aimed at implementing advanced programs, which are for the dsPIC33CK256MP508 - Digital Signal Processor and meet the requisites of Microchip.
 
