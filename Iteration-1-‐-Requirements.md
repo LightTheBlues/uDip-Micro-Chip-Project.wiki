@@ -4,11 +4,11 @@ In this iteration you need to give the requirements your project should meet, an
 Your team's submission should include the following.
 
 # Project/Product Title
-##  Team Info:
+# Team Info:
 
-# Team name: μdip [micro-dip]
+## Team name: μdip [micro-dip]
 
-# Team members
+## Team members
 - Andrew DiFranco
 - Bryan Marquez
 - SeungJun Ryu
