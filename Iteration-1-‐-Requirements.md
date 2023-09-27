@@ -3,7 +3,7 @@ In this iteration you need to give the requirements your project should meet, an
 
 Your team's submission should include the following.
 
-# Project/Product Title
+# Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
 # Team Info:
 
 Team name: μdip [micro-dip]
