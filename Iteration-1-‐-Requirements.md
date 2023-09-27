@@ -33,8 +33,8 @@ Draw your system's use case model and include here.
 * [Example](http://agilemodeling.com/artifacts/useCaseDiagram.htm)
 
 ## UI Sketches: (Jun) //Ask if we need UI
-(aka storyboards/mocks) Key UI elements to help express your vision. If it is a phone app you are encouraged to use one of the many nice storyboarding tools for this. Focus on the non-trivial aspects of the app, not the obvious features such as login or change password.
-Key use-cases You don't need to write a long list of use-cases; instead we want use-cases only for complex multi-step processes which are not obvious from the UI sketches. For example, "login" in most applications is a self-explanatory process so you do not need to make a use-case for it. Also if your storyboards/mocks clearly show the stepwise sequence there is no need to repeat that information in a use-case. If you don't have any key use-cases it is a sign your project is too data-centric: it has no interesting algorithms in it.
+ In this project it focuses on finding errors and debugging them, hence the User Interface would likely be in a form of user manual.
+
 * [Draw.io Tool](https://app.diagrams.net/)
 * [Example](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
 
