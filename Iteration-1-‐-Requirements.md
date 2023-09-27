@@ -33,7 +33,7 @@ Draw your system's use case model and include here.
 * [Example](http://agilemodeling.com/artifacts/useCaseDiagram.htm)
 
 ## UI Sketches: (Jun) //Ask if we need UI
- In this project it focuses on finding errors and debugging them, hence the User Interface would likely be in a form of user manual.
+ In this project main tasks are to find errors and debug them, and code the program to make CAN boards communicate each other. The User Interface would likely be in a form of user manual, giving explanations on each steps. Potentially there will be a set of LEDs to show registers' status.
 
 * [Draw.io Tool](https://app.diagrams.net/)
 * [Example](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
