@@ -28,7 +28,7 @@ Include a picture of how your stack will appear in deployment if it is not stand
 Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
 List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
 
-#UML Class Diagram (Leo/ Jun)
+# UML Class Diagram (Leo/ Jun)
 UML Class diagram(s):
 The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
 You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
