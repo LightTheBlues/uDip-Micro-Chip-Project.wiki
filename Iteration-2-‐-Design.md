@@ -27,9 +27,9 @@ Team Members:
 *Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.*
 
 # Architecture: 
-*Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+*Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.*
 
-Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
+*Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
 Include a picture of how your stack will appear in deployment if it is not standard.
 Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
 List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.*
