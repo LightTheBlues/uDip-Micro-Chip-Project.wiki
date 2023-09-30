@@ -29,7 +29,7 @@ Team Members:
 # Architecture: 
 *Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.*
 
-[Architecture.drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%202/Architecture.drawio.png)
+！[Architecture.drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%202/Architecture.drawio.png)
 
 *Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
 Include a picture of how your stack will appear in deployment if it is not standard.
