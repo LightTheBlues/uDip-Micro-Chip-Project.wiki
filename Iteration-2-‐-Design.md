@@ -7,9 +7,16 @@ Your document needs to include all of the following components.
 
 # Team Info: 
 
-Team name: 
+Team name: μdip [micro-dip]
 
-Team Members:
+Team members :
+
+- Andrew DiFranco
+- Bryan Marquez
+- SeungJun Ryu
+- Yeongwoong Choi
+- Zhi Yong Li
+
 
 # Vision Statement: 
 *Summarize your project in a few sentences.*
