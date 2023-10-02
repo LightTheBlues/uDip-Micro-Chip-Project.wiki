@@ -19,10 +19,30 @@ Team members :
 
 
 # Vision Statement: 
-*Summarize your project in a few sentences.*
+The main purpose of this project is to gain a basic understanding of control area network (CAN) protocols and embedded programming via implementation onto dsPIC33CK1024MP710 Family microcontrollers. With hands-on experimentation and observation of the dsPIC33EV 5V CAN-LIN STARTER KIT capabilities, preparation and eventual implementation for CAN protocol onto the dsPIC33C Touch-CAN-LIN curiosity development board can be made. 
+
+If implementation of CAN onto the dsPIC33C Touch-CAN-LIN curiosity development board is successful, then a competent understanding of CAN communication, embedded programming and trouble shooting, and microcontrollers should be achieved. 
+
+Although the main goal is to implement CAN communication onto the dsPIC33C Touch-CAN-LIN curiosity development board, additional features could be explored if time permits such as implementation of more advanced communication protocols like CAN-FD.
 
 # Feature List: 
-*Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.*
+* End-of-project deliverables:
+     * Presentation to demonstrate implemented CAN firmware on the Touch-CAN-LIN curiosity development board
+     * Analysis document
+     * Design document
+     * Installation instructions
+     * User manual
+* Implementation:
+     * Run demonstration on the dsPIC33EV 5V CAN-LIN STARTER KIT
+     * CAN-FD protocols on curiosity
+     * CAN 2.0 protocols on curiosity
+     * Masking and filtering of message IDs
+     * Sending and receiving capabilities for various message types between curiosity and starter
+     * Collision detection and handling of arbitration 
+* Possible project expansions:
+     * Can sniffer
+     * Connection between boards to simulate a CAN bus network
+     * Graphical user interface that shows active registers (represented by 4 LED’s)
 
 # UML Use Case Diagram: 
 *Improved use case model from the previous iterations.*
