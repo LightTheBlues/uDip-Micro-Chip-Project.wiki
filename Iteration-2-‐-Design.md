@@ -64,9 +64,6 @@ Include a picture of how your stack will appear in deployment if it is not stand
 Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
 List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.*
 
-# UML Subsystem Diagram (Andrew/Bryan/Yeongwoong)
-
-
 # UML Class diagram(s): (Leo/ Jun)
 *The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
 You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
@@ -75,10 +72,10 @@ Keep the diagrams from becoming so big and the edges so tangled that it is not r
 _Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.*
 
 # Initial code (Bryan/Andrew/Yeongwoong):
-*For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
-If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
-You are required to have at least something there, **including a hundred (or more) lines of original code.** Please add a sentence or two to the wiki under this heading describing your initial implementation.
-All members of the group need to be able to have the dev stack stood up on their own development platform.
+
+**I think that we are probably just going to need to imitate the main function but cater it towards CAN. We can't  really write or test code until we get the boards**
+
+*All members of the group need to be able to have the dev stack stood up on their own development platform.
 Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.*
 
 # Project Timeline(Leo/ Jun):
