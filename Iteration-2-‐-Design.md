@@ -3,7 +3,7 @@ Start with your requirements document (copy it over). Update it based on the fee
 
 Your document needs to include all of the following components.
 
-# Project/Product Title
+# Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
 
 # Team Info: 
 
