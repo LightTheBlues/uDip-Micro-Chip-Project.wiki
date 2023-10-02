@@ -46,6 +46,7 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
 
 # UML Use Case Diagram: 
 *Improved use case model from the previous iterations.*
+![Iteration 2 UML Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/29f4fe31-ee2c-420f-b972-1e2011ec560d)
 
 # Key use-cases: 
 *Improved list of key use cases from the previous iteration.*
