@@ -27,7 +27,7 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
 
 # Feature List: 
 * End-of-project deliverables:
-     * Presentation to demonstrate implemented CAN firmware on the Touch-CAN-LIN curiosity development board
+     * Presentation to demonstrate CAN communication on the Touch-CAN-LIN curiosity development board
      * Analysis document
      * Design document
      * Installation instructions
@@ -37,10 +37,10 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
      * CAN-FD protocols on curiosity
      * CAN 2.0 protocols on curiosity
      * Masking and filtering of message IDs
-     * Sending and receiving capabilities for various message types between curiosity and starter
+     * Sending and receiving capabilities for various message types between curiosity and starter boards
      * Collision detection and handling of arbitration 
 * Possible project expansions:
-     * Can sniffer
+     * Can analyzer 
      * Connection between boards to simulate a CAN bus network
      * Graphical user interface that shows active registers (represented by 4 LED’s)
 
