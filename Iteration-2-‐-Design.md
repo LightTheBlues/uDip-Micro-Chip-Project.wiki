@@ -57,7 +57,8 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
 # Architecture: 
 *Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.*
 
-![Architecture drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/fca79e87-a6cc-4228-abc1-837ce5333a52)
+![Architecture drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3193d1d7-3a6e-4a07-9698-968e080a9389)
+
 
 
 *Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
