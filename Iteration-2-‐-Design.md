@@ -55,9 +55,26 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
 *Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.*
 
 # Architecture: 
-*Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.*
+
 
 ![Architecture drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3193d1d7-3a6e-4a07-9698-968e080a9389)
+Header Files included within the dsPIC33CK library:
+
+* <assert.h>; diagnostics
+* <ctype.h>; char handling
+* <errno.h>; errors
+* <float.h>; floating-point characteristics
+* <limits.h>; implementation-defined limits
+* <locale.h>; localization
+* <setjmp.h>; non-local jumps
+* <signal.h>; signal handling
+* <stdarg.h>; variable argument lists
+* <stddef.h>; common definitions
+* <stdio.h>; input and output
+* <stdlib.h>; utility functions
+* <string.h>; string functions
+* <time.h>; date and time functions
+* <math.h>; mathematical functions
 
 
 
