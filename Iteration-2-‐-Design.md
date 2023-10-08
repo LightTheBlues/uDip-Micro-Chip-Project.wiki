@@ -77,13 +77,6 @@ All code will be developed within the MPLAB IDE X. An older version of the compi
 * <time.h>; date and time functions
 * <math.h>; mathematical functions
 
-
-
-*Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
-Include a picture of how your stack will appear in deployment if it is not standard.
-Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
-List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.*
-
 # UML Class diagram(s):
 
 ![UML_Class_Diagram drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/4701640d-686d-40ff-bfb6-b8549fb82a40)
