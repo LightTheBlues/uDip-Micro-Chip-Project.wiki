@@ -89,10 +89,14 @@ All code will be developed within the MPLAB IDE X. An older version of the compi
 *All members of the group need to be able to have the dev stack stood up on their own development platform.
 Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.*
 
-# Project Timeline(Leo/ Jun):
-![RoadMap timeline](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/4446824d-599b-47bd-9e01-a5ccf7ad2bcc)
-https://github.com/users/LightTheBlues/projects/9/views/2
-*TimeLine also available on google sheet: https://docs.google.com/spreadsheets/d/1Dk7XfM3eOMDzKiJNXWAC6XzPDCDBuHPmGRXASO7O8GA/edit#gid=0
+# Project Timeline:
+![RoadMap timeline](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3b8ef373-d2aa-4d6f-969c-441faf9846d4)
+[Link to the RoadMap Timeline](https://github.com/users/LightTheBlues/projects/9/views/2)
+
+[Our TimeLine also available on google sheet](https://docs.google.com/spreadsheets/d/1Dk7XfM3eOMDzKiJNXWAC6XzPDCDBuHPmGRXASO7O8GA/edit#gid=0)
+
+
+***
 
 
 [Submission](https://github.com/edogdu/software-engineering-course/wiki/Iteration-2:-Design#submission)
