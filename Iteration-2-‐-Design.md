@@ -55,7 +55,7 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
 *Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.*
 
 # Architecture: 
-
+Package Diagram of major subsystems within our software:
 
 ![Architecture drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3193d1d7-3a6e-4a07-9698-968e080a9389)
 
