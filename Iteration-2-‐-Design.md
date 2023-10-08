@@ -92,6 +92,7 @@ Everyone will also need to make at least one commit to the GitHub repo for the g
 # Project Timeline(Leo/ Jun):
 ![RoadMap timeline](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/4446824d-599b-47bd-9e01-a5ccf7ad2bcc)
 https://github.com/users/LightTheBlues/projects/9/views/2
+*TimeLine also available on google sheet: https://docs.google.com/spreadsheets/d/1Dk7XfM3eOMDzKiJNXWAC6XzPDCDBuHPmGRXASO7O8GA/edit#gid=0
 
 
 [Submission](https://github.com/edogdu/software-engineering-course/wiki/Iteration-2:-Design#submission)
