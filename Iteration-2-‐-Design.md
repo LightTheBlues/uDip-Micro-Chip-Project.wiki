@@ -59,7 +59,7 @@ Package Diagram of major subsystems within our software:
 
 ![Architecture drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3193d1d7-3a6e-4a07-9698-968e080a9389)
 
-Header Files included within the dsPIC33CK library:
+All code will be developed within the MPLAB IDE X. An older version of the compiler is necessary (v1.7 or earlier) is required to compile code written in the IDE and transfer it to the board. MCC Melody will automatically import any of these header files in to Main.C when necessary:
 
 * <assert.h>; diagnostics
 * <ctype.h>; char handling
