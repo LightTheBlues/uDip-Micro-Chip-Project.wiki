@@ -83,7 +83,7 @@ All code will be developed within the MPLAB IDE X. An older version of the compi
 
 
 # Initial code (Bryan/Andrew/Yeongwoong):
-The initial code can be found in the *First_Prototype.c* folder. This code is not functional or testable at the time of creation due to not yet possessing the required devices needed for it to execute properly. This code is more of a concept for what the Curiosity board's code will look like in the future.
+The initial code can be found in the *[First_Prototype.c](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/First_Prototype.c)* folder. This code is not functional or testable at the time of creation due to not yet possessing the required devices needed for it to execute properly. This code is more of a concept for what the Curiosity board's code will look like in the future.
 
 # Project Timeline:
 ![RoadMap timeline](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3e4034a4-bb99-4a9e-9e02-a6c19c00471e)
