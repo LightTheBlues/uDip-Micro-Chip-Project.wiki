@@ -1,8 +1,3 @@
-# Refined Requirement Document (Everyone)
-Start with your requirements document (copy it over). Update it based on the feedback received from your requirements document, and include the explicit new refinements listed below as well.
-
-Your document needs to include all of the following components.
-
 # Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
 
 # Team Info: 
@@ -94,20 +89,3 @@ TimeLine also available on google sheet : [link](https://docs.google.com/spreads
 
 
 ***
-
-
-[Submission](https://github.com/edogdu/software-engineering-course/wiki/Iteration-2:-Design#submission)
-In the Wiki pages of the repo, create a page named “Iteration 2 - Design”. Submit all requirements (above) in this page.
-Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
-You will need to make a well-organized and readable wiki.
-Use [draw.io](http://draw.io/) to draw UML Use Case Model and UML Class Diagrams, as well as Architecture.
-Print the wiki page as PDF and upload to BB.
-[Reading](https://github.com/edogdu/software-engineering-course/wiki/Iteration-2:-Design#reading)
-[UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)
-[UML Class Diagram by Ambler](http://agilemodeling.com/artifacts/classDiagram.htm)
-[UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
-[JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
-[UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
-[Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
-[Design Patterns Tutorial from SourceMaking](https://sourcemaking.com/design_patterns)
-(Adapted from http://pl.cs.jhu.edu/oose/index.shtml)
