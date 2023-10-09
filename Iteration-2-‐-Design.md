@@ -78,7 +78,7 @@ All code will be developed within the MPLAB IDE X. An older version of the compi
 ![UML_Class_Diagram drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/4701640d-686d-40ff-bfb6-b8549fb82a40)
 
 
-# Initial code (Bryan/Andrew/Yeongwoong):
+# Initial code:
 The initial code can be found in the *[First_Prototype.c](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/First_Prototype.c)* folder. This code is not functional or testable at the time of creation due to not yet possessing a CAN analyzer which is required for the code to function properly. This code is more of a concept for what the Curiosity board's code will look like in the future.
 
 # Project Timeline:
