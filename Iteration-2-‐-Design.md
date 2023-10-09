@@ -54,8 +54,7 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
      * Debug - If the switches and LEDs do not interact as intended review the code and repeat the steps.
 
 # Sequence Diagrams: 
-![Iteration 2 Sequence Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%202/Sequence%20Diagram.drawio)
-
+![Iteration 2 seq](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%202/seq.png?raw=true)
 # Architecture: 
 Package Diagram of major subsystems within our software:
 
