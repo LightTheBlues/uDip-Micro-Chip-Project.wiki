@@ -49,9 +49,9 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
 ![Iteration 2 UML Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/29f4fe31-ee2c-420f-b972-1e2011ec560d)
 
 # Key use-cases: 
-     * Set up devices: connect given boards and open IDE program, open the code, and transfer onto the board.
-     * Interact: users will be able to press a board switch to send a message of a particular ID onto the bus. Observe how the LEDs on the board acts
-     * Debug: If the switches and LEDs do not interact as intended review the code and repeat the steps.
+     * Set up devices - connect given boards and open IDE program, open the code, and transfer onto the board.
+     * Interact - users will be able to press a board switch to send a message of a particular ID onto the bus. Observe how the LEDs on the board acts
+     * Debug - If the switches and LEDs do not interact as intended review the code and repeat the steps.
 
 # Sequence Diagrams: 
 *Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.*
