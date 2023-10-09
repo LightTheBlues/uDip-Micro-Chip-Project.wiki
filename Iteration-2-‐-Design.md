@@ -50,7 +50,7 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
 
 # Key use-cases: 
      * Set up devices - connect given boards and open IDE program, open the code, and transfer onto the board.
-     * Interact - users will be able to press a board switch to send a message of a particular ID onto the bus. Observe how the LEDs on the board acts
+     * Interact - users will be able to press a board switch to send a message of a particular ID onto the bus. Observe how the LEDs on the board acts.
      * Debug - If the switches and LEDs do not interact as intended review the code and repeat the steps.
 
 # Sequence Diagrams: 
