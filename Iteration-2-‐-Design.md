@@ -83,11 +83,7 @@ All code will be developed within the MPLAB IDE X. An older version of the compi
 
 
 # Initial code (Bryan/Andrew/Yeongwoong):
-
-**I think that we are probably just going to need to imitate the main function but cater it towards CAN. We can't  really write or test code until we get the boards**
-
-*All members of the group need to be able to have the dev stack stood up on their own development platform.
-Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.*
+The initial code can be found in the *First_Prototype.c* folder. This code is not functional or testable at the time of creation due to not yet possessing the required devices needed for it to execute properly. This code is more of a concept for what the Curiosity board's code will look like in the future.
 
 # Project Timeline:
 ![RoadMap timeline](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3e4034a4-bb99-4a9e-9e02-a6c19c00471e)
