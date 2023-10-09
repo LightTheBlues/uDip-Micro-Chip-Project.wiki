@@ -55,6 +55,7 @@ Although the main goal is to implement CAN communication onto the dsPIC33C Touch
 
 # Sequence Diagrams: 
 ![Iteration 2 Sequence Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%202/Sequence%20Diagram.drawio)
+
 # Architecture: 
 Package Diagram of major subsystems within our software:
 
