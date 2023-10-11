@@ -33,6 +33,8 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 * Error counters
 3) Bit timing
 * Synchronization and mid-frame re-synchronization 
+4) Repeatability
+* Sending Messages in succession
 
 ### Objectives and success criteria of the project
 
