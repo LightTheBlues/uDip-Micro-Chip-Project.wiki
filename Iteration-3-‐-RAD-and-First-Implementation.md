@@ -2,7 +2,7 @@
 
 **Responsibilities:**
 
-**Intro and current system: Yeong & Leo**
+**Intro & current system: Yeong & Leo**
 
 **System models & overview: Bryan & Andrew**
 
