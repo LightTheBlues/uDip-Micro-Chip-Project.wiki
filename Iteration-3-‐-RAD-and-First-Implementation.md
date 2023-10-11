@@ -48,6 +48,12 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 **Go over the meanings of words previously mentioned in the intro. More definitions will be added later as the document is being written**
 
+**Masking & Filtering**- Masking and Filtering refers to a technique used to filter and selectively process CAN messages based on the content of their identifier.
+
+**CAN** - Controller Area Network (CAN) is a data communication protocol utilized for broadcasting data and managing control systems.
+
+**CAN-FD**- Controller Area Network Flexible Data-rate (CAN-FD), is an extension of CAN 2.0 that offers increased flexibility and higher data rates. It retains the same frame formats as CAN 2.0 but can switch to faster bit rates during data transmission.
+
 ### References
 
 * CAN and CAN FD Protocol and Physical Layer Basics: https://mu.microchip.com/understanding-the-can-fd-protocol
