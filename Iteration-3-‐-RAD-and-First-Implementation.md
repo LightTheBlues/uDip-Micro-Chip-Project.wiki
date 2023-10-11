@@ -1,5 +1,13 @@
 *There was an overview in the introduction section originally (idk why)*
 
+**Responsibilities:**
+
+**Intro and current system: Yeong & Leo**
+
+**System models & overview: Bryan & Andrew**
+
+**Glossary & nonfunctional & functional requirements: Jun**
+
 # Requirements Analysis Document (RAD)
 
 # First Implementation
