@@ -50,6 +50,12 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 ### References
 
+* CAN and CAN FD Protocol and Physical Layer Basics: https://mu.microchip.com/understanding-the-can-fd-protocol
+* dsPIC33EV 5V CAN-LIN Starter Kit User’s Guide: https://ww1.microchip.com/downloads/en/DeviceDoc/50002311A.pdf
+* dsPIC33C Touch-CAN-LIN Curiosity Development Board User’s Guide: https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/UserGuides/dsPIC33C-Touch-CAN-LIN-Development-Board-Users-Guide-DS70005531.pdf
+* dsPIC33CK1024MP710 Family Data Sheet: https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/DataSheets/dsPIC33CK1024MP710-Family-Data-Sheet-DS70005496.pdf
+* CAN Bus description from Wikipedia: https://en.wikipedia.org/wiki/CAN_bus
+
 ## 2) Current
 
 ## 3) Proposed System
