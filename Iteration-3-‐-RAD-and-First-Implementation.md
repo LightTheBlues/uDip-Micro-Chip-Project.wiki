@@ -19,7 +19,7 @@
 Demonstrate control area network (CAN) communication via implementation of CAN firmware onto the dsPIC33C Digital Signal Controller (DSC)
 
 ### Scope of the system
-
+**I'm just brainstorming (please feel free to adjust). The bullet points may be movable to be included as individual objectives in the next section idk**
 1) Message transmission and reception
 * Bit masking and filtering
 * Message acknowledgement
@@ -33,6 +33,9 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 * Synchronization and mid-frame re-synchronization 
 
 ### Objectives and success criteria of the project
+
+Connection between two digital signal controllers (DSC) that demonstrates *reliable* and *continuous* CAN communication similar to a bus that may be found within a motor vehicle.
+
 ### Definitions, acronyms, and abbreviations
 ### References
 
