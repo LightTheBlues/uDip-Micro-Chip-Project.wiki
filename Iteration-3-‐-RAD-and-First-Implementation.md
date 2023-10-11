@@ -54,6 +54,8 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 **CAN-FD**- Controller Area Network Flexible Data-rate (CAN-FD), is an extension of CAN 2.0 that offers increased flexibility and higher data rates. It retains the same frame formats as CAN 2.0 but can switch to faster bit rates during data transmission.
 
+**Collision**- Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process.
+
 ### References
 
 * CAN and CAN FD Protocol and Physical Layer Basics: https://mu.microchip.com/understanding-the-can-fd-protocol
