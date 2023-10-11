@@ -16,7 +16,7 @@
 
 ### Purpose of the system
 
-Demonstrate control area network (CAN) communication via implementation of CAN firmware onto the dsPIC33C Digital Signal Controller (DSC)
+Demonstrate control area network (CAN) communication via implementation of CAN firmware onto the dsPIC33C Digital Signal Controller (DSC). This firmware will ensure seamless communication and data exchange between the dsPIC33C DSC and any other separate nodes that share the same network. The system should showcase how CAN works, its flexibility regarding adding and removing nodes from a CAN network, and why it's chosen to be the primary communication method between devices in an automotive context.
 
 ### Scope of the system
 
@@ -40,7 +40,7 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 * **Connection between two digital signal controllers (DSC) that demonstrates *reliable* and *continuous* CAN communication similar to a bus that may be found within a motor vehicle.**
 
-* Inclusion of user interaction with the board through the use of the various on-board peripherals on both boards.
+* Inclusion of user interaction with both the dsPIC33C Touch-CAN-LIN curiosity development board and dsPIC33EV 5V CAN-LIN STARTER KIT through the on-board peripherals.
 
 * Demonstrate function and usage of the CAN bus analyzer.
 
