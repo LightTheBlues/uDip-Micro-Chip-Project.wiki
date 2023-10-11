@@ -23,18 +23,28 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 **I'm just brainstorming (please feel free to adjust). The bullet points may be movable to be included as individual objectives in the next section idk**
 
 1) Message transmission and reception
-* Bit masking and filtering
-* Message acknowledgement
-* Various frames (data frames, error frames, remote frames, overload frames)
-* Inter-frame spacing
+
+> * **Bit masking and filtering**: The project will implement the Bit masking and filtering mechanism into the dsPIC33C DSC board, ensure the transmitted bits  follows the correct operation within the CAN protocol.
+ 
+> * **Message acknowledgement**:  This project will ensure the process of sending and receiving messages or data over the Controller Area Network (CAN).
+
+> * **Various frames**:  In CAN communication, different types of frames are used to structure data. These include data frames, control frame, Cyclic redundancy check and begin and end frame. The project will ensure this is address correctly base om the format requirement.
+
+> * **Inter-frame spacing**: We will ensure frames follow inter-frame spacing to prevent collisions and ensure efficient communication on the CAN bus. 
+
 2) Error handling and detection
-* Bit stuffing
-* Error frames
-* Error counters
+
+> * **Bit stuffing** : Ensure the bit stuffing is used in the frame to to prevent long sequences of identical bits misinterpreted the original data.
+
+> * **Error frames**: Ensure Error frame is detected when occur in the CAN network. 
+> * **Error counters**: We will implement a error counter to keep track of errors happen within the CAN network.
+
 3) Bit timing
-* Synchronization and mid-frame re-synchronization 
+
+> * **Synchronization and mid-frame re-synchronization**: We will ensure all devices on the network are aligned in correct timing and can correctly interpret the data. We will also ensure it keep synchronization within a data frame.
+
 4) Repeatability
-* Sending Messages in succession
+> * **Sending Messages in succession** :  that the project should be capable of reliably reproducing the same results and behavior in a consistent and predictable manner, ensuring properly transmitted and received frame in order.
 
 ### Objectives and success criteria of the project
 
@@ -57,6 +67,10 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 **Bit Time** - the "bit time" refers to the time taken for one complete bit to be transmitted on the CAN bus.
 
 **Frame** - A frame is a structured unit of data used in computer networking to encapsulate and transmit information, containing elements like addressing, error-checking, and the actual data payload. It ensures organized and reliable data communication over networks.
+
+**Inter-frame spacing** - Inter-frame spacing defines the time intervals between consecutive frames to prevent collisions and ensure efficient communication on the CAN bus. 
+
+**Bit Stuffing**: Bit stuffing is a technique used to maintain data integrity by inserting extra bits into the data stream when necessary to prevent long sequences of identical bits
 
 ### References
 
