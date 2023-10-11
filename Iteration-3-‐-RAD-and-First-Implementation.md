@@ -46,8 +46,6 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 ### Definitions, acronyms, and abbreviations
 
-**Go over the meanings of words previously mentioned in the intro. More definitions will be added later as the document is being written**
-
 **Masking & Filtering**- Masking and Filtering refers to a technique used to filter and selectively process CAN messages based on the content of their identifier.
 
 **CAN** - Controller Area Network (CAN) is a data communication protocol utilized for broadcasting data and managing control systems.
