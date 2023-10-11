@@ -45,6 +45,9 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 * Demonstrate function and usage of the CAN bus analyzer.
 
 ### Definitions, acronyms, and abbreviations
+
+**Go over the meanings of words previously mentioned in the intro. More definitions will be added later as the document is being written**
+
 ### References
 
 ## 2) Current
