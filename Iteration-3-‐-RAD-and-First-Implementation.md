@@ -15,7 +15,23 @@
 ## 1) Introduction
 
 ### Purpose of the system
+
+Demonstrate control area network (CAN) communication via implementation of CAN firmware onto the dsPIC33C Digital Signal Controller (DSC)
+
 ### Scope of the system
+
+1) Message transmission and reception
+* Bit masking and filtering
+* Message acknowledgement
+* Various frames (data frames, error frames, remote frames, overload frames)
+* Inter-frame spacing
+2) Error handling and detection
+* Bit stuffing
+* Error frames
+* Error counters
+3) Bit timing
+* Synchronization and mid-frame re-synchronization 
+
 ### Objectives and success criteria of the project
 ### Definitions, acronyms, and abbreviations
 ### References
