@@ -38,9 +38,11 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 ### Objectives and success criteria of the project
 
-**Missing individual objectives**
+**Connection between two digital signal controllers (DSC) that demonstrates *reliable* and *continuous* CAN communication similar to a bus that may be found within a motor vehicle.**
 
-Connection between two digital signal controllers (DSC) that demonstrates *reliable* and *continuous* CAN communication similar to a bus that may be found within a motor vehicle.
+Inclusion of user interaction with the board through the use of the various on-board peripherals on both boards.
+
+Demonstrate function and usage of the CAN bus analyzer.
 
 ### Definitions, acronyms, and abbreviations
 ### References
