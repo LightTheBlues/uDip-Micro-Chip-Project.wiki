@@ -1,3 +1,5 @@
+*There was an overview in the introduction section originally (idk why)*
+
 # Requirements Analysis Document (RAD)
 
 # First Implementation
@@ -9,7 +11,6 @@
 ### Objectives and success criteria of the project
 ### Definitions, acronyms, and abbreviations
 ### References
-### Overview
 
 ## 2) Current
 
