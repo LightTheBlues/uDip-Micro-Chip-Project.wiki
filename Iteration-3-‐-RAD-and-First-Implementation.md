@@ -52,11 +52,11 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 **CAN** - Controller Area Network (CAN) is a data communication protocol utilized for broadcasting data and managing control systems.
 
-**CAN-FD**- Controller Area Network Flexible Data-rate (CAN-FD), is an extension of CAN 2.0 that offers increased flexibility and higher data rates. It retains the same frame formats as CAN 2.0 but can switch to faster bit rates during data transmission.
+**CAN-FD** - Controller Area Network Flexible Data-rate (CAN-FD), is an extension of CAN 2.0 that offers increased flexibility and higher data rates. It retains the same frame formats as CAN 2.0 but can switch to faster bit rates during data transmission.
 
-**Collision**- Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process.
+**Collision** - Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process.
 
-**Bit Time**- the "bit time" refers to the time taken for one complete bit to be transmitted on the CAN bus.
+**Bit Time** - the "bit time" refers to the time taken for one complete bit to be transmitted on the CAN bus.
 
 **Frame** - A frame is a structured unit of data used in computer networking to encapsulate and transmit information, containing elements like addressing, error-checking, and the actual data payload. It ensures organized and reliable data communication over networks.
 
