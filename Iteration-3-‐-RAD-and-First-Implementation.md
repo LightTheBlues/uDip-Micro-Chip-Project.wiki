@@ -50,9 +50,19 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 * **Connection between two digital signal controllers (DSC) that demonstrates *reliable* and *continuous* CAN communication similar to a bus that may be found within a motor vehicle.**
 
-* Inclusion of user interaction with both the dsPIC33C Touch-CAN-LIN curiosity development board and dsPIC33EV 5V CAN-LIN STARTER KIT through the on-board peripherals.
+> This Primary objective is to establish CAN Feature on dsPIC33C Touch-CAN-LIN Curiosity Development Board and the dsPIC33EV 5V CAN-LIN STARTER KIT. We will ensure reliable and continuous communication between two board using CAN protocols.
 
-* Demonstrate function and usage of the CAN bus analyzer.
+* **Inclusion of user interaction with both the dsPIC33C Touch-CAN-LIN curiosity development board and dsPIC33EV 5V CAN-LIN STARTER KIT through the on-board peripherals.**
+
+> We will ensure the CAN protocol is enabling between two board. Users should be able to engage with the development boards using the onboard peripherals, allowing them to send or receive CAN messages through CAN Bus Network.
+
+
+
+
+* **Demonstrate function and usage of the CAN bus analyzer**
+
+>  The project should demonstrate how a CAN Sniffer can be used to monitor and analyze the CAN communication. This includes showing the tool's 
+>  capabilities for real-time monitoring, error detection, and data analysis within the CAN network.
 
 ### Definitions, acronyms, and abbreviations
 
@@ -70,7 +80,7 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 **Inter-frame spacing** - Inter-frame spacing defines the time intervals between consecutive frames to prevent collisions and ensure efficient communication on the CAN bus. 
 
-**Bit Stuffing**: Bit stuffing is a technique used to maintain data integrity by inserting extra bits into the data stream when necessary to prevent long sequences of identical bits
+**Bit Stuffing** - Bit stuffing is a technique used to maintain data integrity by inserting extra bits into the data stream when necessary to prevent long sequences of identical bits
 
 ### References
 
