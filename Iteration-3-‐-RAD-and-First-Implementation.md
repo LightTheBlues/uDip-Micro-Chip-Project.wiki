@@ -56,9 +56,6 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 > We will ensure the CAN protocol is enabling between two board. Users should be able to engage with the development boards using the onboard peripherals, allowing them to send or receive CAN messages through CAN Bus Network.
 
-
-
-
 * **Demonstrate function and usage of the CAN bus analyzer**
 
 >  The project should demonstrate how a CAN Sniffer can be used to monitor and analyze the CAN communication. This includes showing the tool's 
@@ -91,6 +88,14 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 * CAN Bus description from Wikipedia: https://en.wikipedia.org/wiki/CAN_bus
 
 ## 2) Current
+
+The CAN protocol is a cost-effective communication option with real-time capabilities suitable for complex electrical environments. Various boards support the CAN protocol.
+
+CAN is versatile and finds applications in a wide range of fields. While initially designed for interconnecting automotive devices, it has expanded into various industries. Crucial use-cases include agricultural equipment, navigational equipment, mechanical control, aircraft fueling systems, medical instruments, maritime applications such as ships, lighting control systems, and robotics.
+
+For example, medical equipment manufacturers have integrated CAN into medical devices, and hospitals utilize CAN-based systems to control room components like lights, cameras, and X-ray machines.
+
+Microchip Technology provides an Integrated Development Environment (IDE) known as MPLAB-X, offering powerful features such as visualized I/O operations, code debugging, and validation of embedded designs for microcontrollers and digital signal controllers. This tool allows for the implementation and testing of CAN communication codes compatible with the dsPIC33C family
 
 ## 3) Proposed System
 
