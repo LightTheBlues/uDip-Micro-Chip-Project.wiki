@@ -20,8 +20,6 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 ### Scope of the system
 
-**I'm just brainstorming (please feel free to adjust). The bullet points may be movable to be included as individual objectives in the next section idk**
-
 1) Message transmission and reception
 
 > * **Bit masking and filtering**: The project will implement the Bit masking and filtering mechanism into the dsPIC33C DSC board, ensure the transmitted bits  follows the correct operation within the CAN protocol.
@@ -100,6 +98,11 @@ Microchip Technology provides an Integrated Development Environment (IDE) known 
 ## 3) Proposed System
 
 ### Overview
+
+Control area network (CAN) protocol firmware will be implemented onto the dsPIC33C Touch-CAN-LIN curiosity development board and altered on the dsPIC33EV 5V CAN-LIN STARTER KIT to enable seamless CAN bus communication between both boards. In addition to enabling CAN bus communication between both boards, a CAN analyzer will be included to monitor the bus network and demonstrate functionality through viewing of messages and sending of messages with custom ID numbers.
+
+The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN curiosity development board, the dsPIC33EV 5V CAN-LIN STARTER KIT, and the CAN analyzer. If time permits, then additional nodes and functionality of the firmware may be added.
+
 ### Functional requirements
 ### Non functional requirements 
 
