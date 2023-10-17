@@ -155,7 +155,7 @@ Due to the nature of the project, no user interface will be created that is uniq
 
 **Automotive environment facilitated by CAN communication:**
 
-![Car Dashboard](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Car%20Dashboard.png) 
+![Car Dashboard](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/CARLABEL.png) 
 
 Car dashboard information, although mostly dominant in older automotive vehicles, is facilitated by CAN communication.
 
