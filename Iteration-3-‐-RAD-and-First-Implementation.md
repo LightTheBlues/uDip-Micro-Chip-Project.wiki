@@ -149,7 +149,7 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 ![Obj Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/ObjectModel.png)
 
 - Dynamic model
-![DyDiagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/DynamicDiag.drawio)
+![DyDiagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/DynamicDiag2.png)
 ### User interface—navigational paths and screen mock-ups
 
 There are two User-interface applications to consider when describing CAN implementations; that of the developer (how we interact with the system) and that of the user (how they interface with the specific end products it's used in). 
