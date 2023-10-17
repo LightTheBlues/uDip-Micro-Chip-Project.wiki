@@ -162,13 +162,13 @@ Car dashboard information, although mostly dominant in older automotive vehicles
 
 ## 4) Glossary
 Legend:
-R = Readable bit 
-W = Writable bit 
-U = Unimplemented bit, read as ‘0’
--n = Value at POR 
-‘1’ = Bit is set 
-‘0’ = Bit is cleared 
-x = Bit is unknown
+- R = Readable bit 
+- W = Writable bit 
+- U = Unimplemented bit, read as ‘0’
+- -n = Value at POR 
+- ‘1’ = Bit is set 
+- ‘0’ = Bit is cleared 
+- x = Bit is unknown
 
 * CAN - Controller Area Network, which is a data-communication protocol used for broadcasting data and controlling the system.
 * CAN FD - Controller Area Network Flexible Data-rate. An extension of CAN 2.0 that allows more flexibility and higher data rates. CAN FD uses the same frame formats as CAN 2.0, but it can switch to a faster bit rate during the data transmission.
