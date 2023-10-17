@@ -116,11 +116,23 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
      - The firmware should be able to adequately handle message errors to ensure that the network stays running. 
 
 - Performance
+	- The performance feature from the Microchip is to write codes, send them back and forth with the board. At this point we were able to take a step forward and test out the board if the code is working.
+
 - Supportability
+	- The IDE software, MPLAB® X IDE supports Windows, Linux, and macOS. The code will be then transferred to the CAN board.
+
 - Implementation
+The system is mainly used in a car to read in signals from sensors and switches and outputs to the user as a form of LED blinks or other connectable devices.
+
 - Interface
+	- There is no specific required User Interface. Interface for User will be mainly LEDs, and possibly other types of signal units.
+
 - Packaging
+	- The system used for IDE can be downloaded from Microchip > Tools and Resources > Develope > MPLAB® X IDE.
+	- Code will be delivered to the CAN board using the IDE.
+
 - Legal
+	- The IDE software is provided by Microchip, free to download and use.
 
 ### System Models
 
