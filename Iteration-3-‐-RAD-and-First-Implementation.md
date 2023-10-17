@@ -143,7 +143,13 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 - Dynamic model
 - User interface—navigational paths and screen mock-ups
 
-Due to the nature of the project. The only user interface involved 
+Due to the nature of the project, no user interface will be created that is unique to this project. Rather, the only user interface included will be the one associated with the CAN analyzer:
+
+![Transmit GUI](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Transmit%20GUI.png) 
+
+![Bus Traffic GUI](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Bus%20Traffic%20GUI.png) 
+
+![Car Dashboard](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Car%20Dashboard.png) 
 
 
 ## 4) Glossary
