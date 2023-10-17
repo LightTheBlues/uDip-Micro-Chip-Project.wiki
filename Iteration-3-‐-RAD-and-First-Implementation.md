@@ -134,7 +134,11 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 - Dynamic model
 ### User interface—navigational paths and screen mock-ups
 
-Due to the nature of the project, no user interface will be created that is unique to this project. Rather, the only user interface included will be the one associated with the CAN analyzer:
+There are two User-interface applications to consider when describing CAN implementations; that of the developer (how we interact with the system) and that of the user (how they interface with the specific end products it's used in). 
+
+The developer’s primary mode of interacting with the CAN interface is through the GUI of a CAN Analyzer (shown below):
+
+
 
 **GUI to transmit messages onto the bus:**
 
@@ -144,11 +148,21 @@ Due to the nature of the project, no user interface will be created that is uniq
 
 ![Bus Traffic GUI](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Bus%20Traffic%20GUI.png) 
 
-**Automotive environment facilitated by CAN communication:**
-
+**CAN in Context:**
+The most common end product that a typical “user” interfaces with CAN is through a vehicle. Below is some of the more common systems found within a car which rely on CAN BUS communication:
 ![Car Dashboard](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/CARLABEL.png) 
 
-Car dashboard information, although mostly dominant in older automotive vehicles, is facilitated by CAN communication.
+1: External Controls/ Indicators (L1)
+Turn signal and headlamp control are selected by the driver toggling the lever switch as indicated by L(1). This change of position is sent to the ECU via CAN, where it will update the cars’ peripheries.
+2: System Diagnostics (L2)
+Most analog readouts (e.g. speed, rpm) tie directly to dashboard readout via mechanical means that do not employ the use of CAN. However, other functions such as temperature readouts are sent digitally using CAN protocols, replacing less accurate and cumbersome mechanical devices used in the past.
+3: Climate Control (L3)
+CAN connects a network of temperature sensors found within the cabin which provide feedback to climate control routines carried out by the ECU.
+4: Infotainment Control (L4)
+Volume control, input selection, are peripheries controlled by the driver and handled by the CPU onboard the dash. Even though information is not being sent to the ECU, a CAN bus internal to the infotainment is used to transmit these changes.
+5: Acceleration Controls (L5)
+Variable speed controls are still mostly mechanical, but sudden changes in acceleration (e.g. pressing the brakes) is still transmitted directly to ECU, which sends another message to toggle the brake light indicators.
+
 
 
 ## 4) Glossary
