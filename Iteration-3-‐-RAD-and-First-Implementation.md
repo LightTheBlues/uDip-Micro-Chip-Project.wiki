@@ -122,7 +122,7 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 	- The IDE software, MPLAB® X IDE supports Windows, Linux, and macOS. The code will be then transferred to the CAN board.
 
 - Implementation
-The system is mainly used in a car to read in signals from sensors and switches and outputs to the user as a form of LED blinks or other connectable devices.
+	- The system is mainly used in a car to read in signals from sensors and switches and outputs to the user as a form of LED blinks or other connectable devices.
 
 - Interface
 	- There is no specific required User Interface. Interface for User will be mainly LEDs, and possibly other types of signal units.
