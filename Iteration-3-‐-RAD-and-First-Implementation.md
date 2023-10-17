@@ -104,6 +104,13 @@ Control area network (CAN) protocol firmware will be implemented onto the dsPIC3
 The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN curiosity development board, the dsPIC33EV 5V CAN-LIN STARTER KIT, and the CAN analyzer. If time permits, then additional nodes and functionality of the firmware may be added. 
 
 ### Functional requirements
+
+- Both boards should be able to transmit and receive various message types.
+- Masking and filtering of messages to ensure that both boards accept some messages while ignoring others.
+- Both boards should be able to detect errors and act accordingly to allow continuity of the network.
+- Basic user interactions on each board that allow messages of specific ID numbers to be sent onto the bus.
+> At a minimum, the on-board switches on each board will be the primary means of user interaction.
+
 ### Non functional requirements 
 
 - Usability
