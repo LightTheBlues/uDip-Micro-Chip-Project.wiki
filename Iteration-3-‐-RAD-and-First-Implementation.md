@@ -149,6 +149,7 @@ The developer’s primary mode of interacting with the CAN interface is through 
 ![Bus Traffic GUI](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Bus%20Traffic%20GUI.png) 
 
 **CAN in Context:**
+
 The most common end product that a typical “user” interfaces with CAN is through a vehicle. Below is some of the more common systems found within a car which rely on CAN BUS communication:
 ![Car Dashboard](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/CARLABEL.png) 
 
