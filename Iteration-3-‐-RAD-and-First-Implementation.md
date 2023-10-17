@@ -1,7 +1,5 @@
 # Requirements Analysis Document (RAD)
 
-# First Implementation
-
 ## 1) Introduction
 
 ### Purpose of the system
@@ -211,6 +209,6 @@ Masking & Filtering- Masking and Filtering refers to a technique used to filter 
 
 **Microchip Technology made IDE** - Integrated Development Environment - which is named for MPLAB-X. 
 
-## 5)First Implementation
+# First Implementation
 
-In order to initiate CAN functions, we need to obtain a CAN analyzer. We expect to get the CAN analyzer at a later stage, and have no code (pertaining to CAN protocols) to comit.Until then, we are currently writing code that manipulates the application layer (e.g. buttons, LED, temperature sensor, potentiometer) of both boards.
+In order to initiate CAN functions, we need to obtain a CAN analyzer. We expect to get the CAN analyzer at a later stage, and have no code (pertaining to CAN protocols) to commit. Until then, we are currently writing code that manipulates the application layer (e.g. buttons, LED, temperature sensor, potentiometer) of both boards.
