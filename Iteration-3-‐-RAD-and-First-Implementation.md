@@ -155,12 +155,16 @@ The most common end product that a typical “user” interfaces with CAN is thr
 
 1: External Controls/ Indicators (L1)
 Turn signal and headlamp control are selected by the driver toggling the lever switch as indicated by L(1). This change of position is sent to the ECU via CAN, where it will update the cars’ peripheries.
+
 2: System Diagnostics (L2)
 Most analog readouts (e.g. speed, rpm) tie directly to dashboard readout via mechanical means that do not employ the use of CAN. However, other functions such as temperature readouts are sent digitally using CAN protocols, replacing less accurate and cumbersome mechanical devices used in the past.
+
 3: Climate Control (L3)
 CAN connects a network of temperature sensors found within the cabin which provide feedback to climate control routines carried out by the ECU.
+
 4: Infotainment Control (L4)
 Volume control, input selection, are peripheries controlled by the driver and handled by the CPU onboard the dash. Even though information is not being sent to the ECU, a CAN bus internal to the infotainment is used to transmit these changes.
+
 5: Acceleration Controls (L5)
 Variable speed controls are still mostly mechanical, but sudden changes in acceleration (e.g. pressing the brakes) is still transmitted directly to ECU, which sends another message to toggle the brake light indicators.
 
