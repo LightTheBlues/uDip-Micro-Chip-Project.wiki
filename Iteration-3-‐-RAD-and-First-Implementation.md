@@ -114,6 +114,11 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 ### Non functional requirements 
 
 - Usability
+
+> Users should be able to send messages onto the CAN bus via the on-board switches present on each board and through the use of the CAN analyzer software. Installation will also be clearly stated to allow any new user to analyze the CAN communication.
+
+> Due to the nature of this type of project, user usability is limited. In a real world scenario, the user would not be directly associated with the CAN network. Using the automotive context as an example, users simply interact with CAN peripherals while the CAN firmware takes care of everything else. Integration of a full environment of CAN peripherals that the user can interact with is not in the scope of this project. User interaction will only be limited to each board's on-board peripherals.
+
 - Reliability
 - Performance
 - Supportability
