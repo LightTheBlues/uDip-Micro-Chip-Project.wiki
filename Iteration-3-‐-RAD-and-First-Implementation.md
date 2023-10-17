@@ -210,3 +210,7 @@ Masking & Filtering- Masking and Filtering refers to a technique used to filter 
 **Collision** - Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process.
 
 **Microchip Technology made IDE** - Integrated Development Environment - which is named for MPLAB-X. 
+
+## 5)First Implementation
+
+In order to initiate CAN functions, we need to obtain a CAN analyzer. We expect to get the CAN analyzer at a later stage, and have no code (pertaining to CAN protocols) to comit.Until then, we are currently writing code that manipulates the application layer (e.g. buttons, LED, temperature sensor, potentiometer) of both boards.
