@@ -143,6 +143,9 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 ![New Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Use%20Case%20SC.png)
 
 - Object model
+
+![Obj Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/ObjectModel.png)
+
 - Dynamic model
 ### User interface—navigational paths and screen mock-ups
 
