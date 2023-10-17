@@ -143,5 +143,7 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 - Dynamic model
 - User interface—navigational paths and screen mock-ups
 
+Due to the nature of the project. The only user interface involved 
+
 
 ## 4) Glossary
