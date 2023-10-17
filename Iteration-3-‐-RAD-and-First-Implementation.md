@@ -138,6 +138,18 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 
 
 - Scenarios
+
+     - Initial Assumption:
+          > Both boards should be turned on, initialized, and synchronized. Although not required, the CAN analyzer may be connected to the bus if traffic    is to to be monitored. In the context of a car, the car would simply turned on.
+     - Normal function:
+          > All nodes on the bus should be correctly synchronized to both receive and transmit messages on the bus. Nodes should be able to recognize when another message is taking priority and wait their turn.
+     - What can go wrong:
+          > Multiple nodes may send a message at the same time, causing a collision. Nodes should go through an arbitration process to determine which message will be sent onto the bus. In the event that a node loses arbitration, it should wait until the other node finishes broadcasting its message onto the bus before it attempts to send its message again.
+     - Other activities:
+          > A user may be sending multiple kinds of messages on the bus via the peripherals on the boards. In a more realistic context, such as that within a car, multiple nodes will be passively attempting to send their own messages onto the bus.
+     - System state on completion:
+          > The function of CAN communication will never come to completion unless turned off.
+
 - Use case model
 
 ![New Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Use%20Case%20SC.png)
