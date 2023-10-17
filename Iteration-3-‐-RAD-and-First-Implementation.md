@@ -120,6 +120,10 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
     - Due to the nature of this type of project, user usability is limited. In a real world scenario, the user would not be directly associated with the CAN network. Using the automotive context as an example, users simply interact with CAN peripherals while the CAN firmware takes care of everything else. Integration of a full environment of CAN peripherals that the user can interact with is not in the scope of this project. User interaction will only be limited to each board's on-board peripherals.
 
 - Reliability
+
+     - A notable characteristic of CAN nodes is how they react to errors during communication. Each node keeps track of how many errors occur during both reception and transmission. If too many errors are detected by a node, then that node is disabled. This is to ensure that corrupted nodes do not stay active on the network for too long.
+     - The firmware should be able to adequately handle message errors to ensure that the network stays running. 
+
 - Performance
 - Supportability
 - Implementation
