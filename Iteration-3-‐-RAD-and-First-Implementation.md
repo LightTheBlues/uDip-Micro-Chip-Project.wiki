@@ -141,7 +141,7 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 
 - Object model
 - Dynamic model
-- User interface—navigational paths and screen mock-ups
+### User interface—navigational paths and screen mock-ups
 
 Due to the nature of the project, no user interface will be created that is unique to this project. Rather, the only user interface included will be the one associated with the CAN analyzer:
 
