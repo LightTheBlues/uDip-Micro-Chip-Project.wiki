@@ -2,13 +2,13 @@
 
 ## 1) Introduction
 
-### Purpose of the system
+### Purpose Of The System
 
 Demonstrate control area network (CAN) communication via implementation of CAN firmware onto the dsPIC33C Digital Signal Controller (DSC). This firmware will ensure seamless communication and data exchange between the dsPIC33C DSC and any other separate nodes that share the same network. The system should showcase how CAN works, its flexibility regarding adding and removing nodes from a CAN network, and why it's chosen to be the primary communication method between devices in an automotive context.
 
-### Scope of the system
+### Scope Of The System
 
-1) Message transmission and reception
+1) Message Transmission And Reception
 
 > * **Bit masking and filtering**: The project will implement the Bit masking and filtering mechanism into the dsPIC33C DSC board, ensure the transmitted bits  follows the correct operation within the CAN protocol.
  
@@ -32,7 +32,7 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 4) Repeatability
 > * **Sending Messages in succession** :  that the project should be capable of reliably reproducing the same results and behavior in a consistent and predictable manner, ensuring properly transmitted and received frame in order.
 
-### Objectives and success criteria of the project
+### Objectives And Success Criteria Of The Project
 
 * **Connection between two digital signal controllers (DSC) that demonstrates *reliable* and *continuous* CAN communication similar to a bus that may be found within a motor vehicle.**
 
@@ -47,7 +47,7 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 >  The project should demonstrate how a CAN Sniffer can be used to monitor and analyze the CAN communication. This includes showing the tool's 
 >  capabilities for real-time monitoring, error detection, and data analysis within the CAN network.
 
-### Definitions, acronyms, and abbreviations
+### Definitions, Acronyms, And Abbreviations
 
 **Masking & Filtering**- Masking and Filtering refers to a technique used to filter and selectively process CAN messages based on the content of their identifier.
 
@@ -82,7 +82,7 @@ Control area network (CAN) protocol firmware will be implemented onto the dsPIC3
 
 The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN curiosity development board, the dsPIC33EV 5V CAN-LIN STARTER KIT, and the CAN analyzer. If time permits, then additional nodes and functionality of the firmware may be added. 
 
-### Functional requirements
+### Functional Requirements
 
 - Both boards should be able to transmit and receive various message types.
 - Masking and filtering of messages to ensure that both boards accept some messages while ignoring others.
@@ -90,7 +90,7 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
 - Basic user interactions on each board that allow messages of specific ID numbers to be sent onto the bus.
 > At a minimum, the on-board switches on each board will be the primary means of user interaction.
 
-### Non functional requirements 
+### Non Functional Requirements 
 
 - Usability
 
@@ -138,7 +138,7 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
      - System state on completion:
           > The function of CAN communication will never come to completion unless turned off.
 
-- Use case model
+- Use Case Model
 
 ![New Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Use%20Case%20SC.png)
 
