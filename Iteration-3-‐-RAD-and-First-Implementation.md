@@ -67,15 +67,6 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 **CAN-FD** - Controller Area Network Flexible Data-rate (CAN-FD), is an extension of CAN 2.0 that offers increased flexibility and higher data rates. It retains the same frame formats as CAN 2.0 but can switch to faster bit rates during data transmission.
 
-**Collision** - Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process.
-
-**Bit Time** - the "bit time" refers to the time taken for one complete bit to be transmitted on the CAN bus.
-
-**Frame** - A frame is a structured unit of data used in computer networking to encapsulate and transmit information, containing elements like addressing, error-checking, and the actual data payload. It ensures organized and reliable data communication over networks.
-
-**Inter-frame spacing** - Inter-frame spacing defines the time intervals between consecutive frames to prevent collisions and ensure efficient communication on the CAN bus. 
-
-**Bit Stuffing** - Bit stuffing is a technique used to maintain data integrity by inserting extra bits into the data stream when necessary to prevent long sequences of identical bits
 
 ### References
 
@@ -161,8 +152,22 @@ Car dashboard information, although mostly dominant in older automotive vehicles
 
 
 ## 4) Glossary
+Masking & Filtering- Masking and Filtering refers to a technique used to filter and selectively process CAN messages based on the content of their identifier.
 
-* CAN - Controller Area Network, which is a data-communication protocol used for broadcasting data and controlling the system.
-* CAN FD - Controller Area Network Flexible Data-rate. An extension of CAN 2.0 that allows more flexibility and higher data rates. CAN FD uses the same frame formats as CAN 2.0, but it can switch to a faster bit rate during the data transmission.
-* Collision - Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process.
-* Microchip Technology made IDE - Integrated Development Environment - which is named for MPLAB-X. 
+**CAN** - Controller Area Network (CAN) is a data communication protocol utilized for broadcasting data and managing control systems.
+
+**CAN-FD** - Controller Area Network Flexible Data-rate (CAN-FD), is an extension of CAN 2.0 that offers increased flexibility and higher data rates. It retains the same frame formats as CAN 2.0 but can switch to faster bit rates during data transmission.
+
+**Collision** - Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process.
+
+**Bit Time** - the "bit time" refers to the time taken for one complete bit to be transmitted on the CAN bus.
+
+**Frame** - A frame is a structured unit of data used in computer networking to encapsulate and transmit information, containing elements like addressing, error-checking, and the actual data payload. It ensures organized and reliable data communication over networks.
+
+**Inter-frame spacing** - Inter-frame spacing defines the time intervals between consecutive frames to prevent collisions and ensure efficient communication on the CAN bus.
+
+**Bit Stuffing** - Bit stuffing is a technique used to maintain data integrity by inserting extra bits into the data stream when necessary to prevent long sequences of identical bits
+
+**Collision** - Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process.
+
+**Microchip Technology made IDE** - Integrated Development Environment - which is named for MPLAB-X. 
