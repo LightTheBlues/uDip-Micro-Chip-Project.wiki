@@ -55,13 +55,13 @@ The demo code for the dsPIC33EV 5V CAN-LIN STARTER KIT does include CAN communic
 
 ## Proposed software architecture
 
-### Overview 
+### Overview (yeong)
 
-### Subsystem decomposition
+### Subsystem decomposition (Leo)
 
-### Hardware/software mapping
+### Hardware/software mapping (Andrew)
 
-### Persisting data management
+### Persisting data management (Andrew)
 
 Because of the self-contained nature of embedded systems, and the functionality of CAN communication not requiring it, there is no persisting data management that has been planned. Both boards will contain a hard-coded set of message identifiers that they can send onto the bus. 
 
@@ -73,13 +73,13 @@ Due to the nature of this project being mostly conceptual to what you would see 
 
 ![Access control matrix](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/Access%20Control.png)
 
-### Global software control
+### Global software control (yeong)
 
-### Boundary conditions
+### Boundary conditions (Jun)
 
-### Subsystem services
+### Subsystem services (Bryan)
 
-### Glossary 
+### Glossary (Jun)
 
 >
 >
