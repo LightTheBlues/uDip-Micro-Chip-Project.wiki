@@ -71,7 +71,7 @@ Including functionality for the embedded firmware to somehow communicate with an
 
 Due to the nature of this project being mostly conceptual to what you would see in a traditional CAN bus network like inside of an automobile, there is no way to enforce any kind of access control or security of the firmware. The boards require power via connection to a computer, and the CAN communication can only be initiated by opening up the MPLAB X IDE and executing the code manually (to our current knowledge), so this gives any user direct access to every aspect of our firmware. If this is ignored, however, it is possible to make a very simple access control matrix that demonstrates what a user is able to do in terms of the on-board peripherals; this would be similar to the type of access that a driver would have while within an automotive system where their only access is to each in-car peripheral.
 
-
+![Access control matrix](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/Access%20Control.png)
 
 ### Global software control
 
