@@ -76,7 +76,7 @@ Due to the nature of this project being mostly conceptual to what you would see 
 ### Global software control (yeong)
 
 ### Boundary conditions (Jun)
-On this project, initialising and finalising includes:
+On this project, initialising, finalising and error analysis includes:
 
 **Hardware**- Connecting the board to the computer with a data-transmit cable. Error analysis in Hardware includes testing with switches and touch CAN-LIN interacting with LED outputs and CAN Analyser signals.
 
