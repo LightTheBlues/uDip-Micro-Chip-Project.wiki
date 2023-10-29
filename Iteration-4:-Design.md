@@ -80,7 +80,25 @@ Due to the nature of this project being mostly conceptual to what you would see 
 ### Subsystem services (Bryan)
 
 ### Glossary (Jun)
+**CAN** - Stands for Control Area Network. These are small networks that allow devices to communicate through a single bus and without a central computer or server. Each device connected to the bus has equal privileges and can send messages onto the bus at anytime, which all devices will receive, but only some will process while the others will ignore it based on the message identifier.
 
+**(CAN) Arbitration** - Arbitration is the process of collision resolution that happens in a CAN network. When two messages are sent onto the bus at the same time, causing a collision, both of the message identifiers are compared and the one with the lower value will win arbitration and will "take over" the bus. The other device that lost arbitration will attempt again to transmit its message onto the bus.
+
+**Masking & Filtering** - Masking and Filtering refers to a technique used to filter and selectively process CAN messages based on the content of their identifier.
+
+**Collision** - Collision occurs when two or more devices on the bus attempt to transmit a message simultaneously and their bit values are not identical, resulting in a conflict. This conflict can lead to data corruption and errors in the communication process. Because only one message is allowed on the bus at the same time, but all devices are allowed to send messages at anytime, this is a common occurrence that is handled by the firmware.
+
+**CAN-FD** - Controller Area Network Flexible Data-rate (CAN-FD), is an extension of CAN 2.0 that offers increased flexibility and higher data rates. It retains the same frame formats as CAN 2.0 but can switch to faster bit rates during data transmission.
+
+**Bit Time** - the "bit time" refers to the time taken for one complete bit to be transmitted on the CAN bus.
+
+**Frame** - A frame is a structured unit of data used in computer networking to encapsulate and transmit information, containing elements like addressing, error-checking, and the actual data payload. It ensures organized and reliable data communication over networks.
+
+**Inter-frame spacing** - Inter-frame spacing defines the time intervals between consecutive frames to prevent collisions and ensure efficient communication on the CAN bus.
+
+**Bit Stuffing** - Bit stuffing is a technique used to maintain data integrity by inserting extra bits into the data stream when necessary to prevent long sequences of identical bits
+
+**Microchip Technology made IDE** - Integrated Development Environment - which is named for MPLAB-X.
 >
 >
 >
