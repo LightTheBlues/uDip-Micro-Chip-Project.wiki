@@ -1,0 +1,79 @@
+## Introduction
+
+### Purpose of the system
+
+The dsPIC33C family is a family of digital signal controllers (DSC) designed by Microchip to provide advanced sensing, control, and high performance in a variety of design applications. One of these applications is within automotive applications via providing full control area network (CAN) communication, which allows devices within an automobile to communicate efficiently and reliably through a single bus cable. 
+
+Microchip would like our team to implement the firmware for CAN onto the dsPIC33C DSC to demonstrate CAN protocol that is present in all automobiles, and to demonstrate the capabilities of the dsPIC33C Touch-CAN-LIN curiosity development board. To do this, we will be creating a demonstration of a CAN network which includes the dsPIC33C touch-CAN-LIN curiosity board, Microchip's dsPIC33EV 5V CAN-LIN STARTER KIT, and Microchip's CAN bus analyzer. In order for this demonstrative CAN network to function properly, our team will write the firmware that allows both of the boards to communicate properly. Both simultaneously and individually.
+
+### Design goals
+
+Although subject to change due to continuous setbacks that are out of our control, our current design goals are as follows:
+
+- Both boards will be able to both transmit and receive messages between one another.
+- When working individually, both boards will still function properly when running without the presence of the other on the bus. 
+- Firmware will include functionality that allows it to determine message arbitration in the event of a collision.
+- The peripherals on both boards will be included to allow user interaction in some way. The current idea is to send message containing certain identifiers onto the bus when the user interacts with them.
+- Each board will be able to be removed and added onto the bus at anytime. 
+    - When one board is disconnected, the other board should continue communication with the bus analyzer without interruption. 
+    - When a board is added onto the bus, the board that was already there should pick it up in communication.
+- Each board will have a unique set of masks and filters which specifies which messages they should accept and which message they should ignore.
+
+### Definitions, acronyms, and abbreviations
+
+**CAN** - Stands for Control Area Network. These are small networks that allow devices to communicate through a single bus and without a central computer or server. Each device connected to the bus has equal privileges and can send messages onto the bus at anytime, which all devices will receive, but only some will process while the others will ignore it based on the message identifier.
+
+**(CAN) Arbitration** - Arbitration is the process of collision resolution that happens in a CAN network. When two messages are sent onto the bus at the same time, causing a collision, both of the message identifiers are compared and the one with the lower value will win arbitration and will "take over" the bus. The other device that lost arbitration will attempt again to transmit its message onto the bus.
+
+**Masking & Filtering** - Masking and Filtering refers to a technique used to filter and selectively process CAN messages based on the content of their identifier.
+
+**Collision** - A collision occurs when two messages are sent onto the network at the same time and their bit values are not identical. Because only one message is allowed on the bus at the same time, but all devices are allowed to send messages at anytime, this is a common occurrence that is handled by the firmware.
+
+### References
+
+[Starter kit guide](https://ww1.microchip.com/downloads/en/DeviceDoc/50002311A.pdf)
+
+[Starter kit store page (includes demo code)](https://www.microchip.com/en-us/development-tool/DM330018)
+
+[Curiosity board guide](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/UserGuides/dsPIC33C-Touch-CAN-LIN-Development-Board-Users-Guide-DS70005531.pdf) 
+
+[Curiosity board store page (includes demo code)](https://www.microchip.com/en-us/development-tool/EV97U97A)
+
+[dsPIC33CK1024MP710 family Data Sheet](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/DataSheets/dsPIC33CK1024MP710-Family-Data-Sheet-DS70005496.pdf) (Curiosity Board)
+
+[dsPIC33EV256GM106 family Data Sheet](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/dsPIC33EVXXXGM00X-10X-Family-Data-Sheet-DS70005144H.pdf) (Starter Kit)
+
+[CAN Explained by Microchip](https://cdn.discordapp.com/attachments/1151989946836598826/1158544599653044265/CAN_Explained.pdf?ex=651ca23d&is=651b50bd&hm=8cbb67b80234285d353981085a003666460c694f63891f8b060bc6ff9ea49cbe&)
+
+### Overview
+
+## Current software architecture 
+
+## Proposed software architecture
+
+### Overview 
+
+### Subsystem decomposition
+
+### Hardware/software mapping
+
+### Persisting data management
+
+### Access control and security
+
+### Global software control
+
+### Boundary conditions
+
+### Subsystem services
+
+### Glossary 
+
+>
+>
+>
+
+
+
+
+
