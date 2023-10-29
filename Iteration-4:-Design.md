@@ -49,6 +49,10 @@ Although subject to change due to continuous setbacks that are out of our contro
 
 ## Current software architecture 
 
+Demo code for CAN communication is provided for the dsPIC33EV 5V CAN-LIN STARTER KIT is provided by Microchip. There is also demo code provided for the dsPIC33C Touch-CAN-LIN curiosity development board, but this does not include CAN communication. 
+
+The demo code for the dsPIC33EV 5V CAN-LIN STARTER KIT does include CAN communication, but this will most likely only be used as a reference. Although code will be used whenever possible, new code will need to be written for the dsPIC33C touch-CAN-LIN curiosity board, and new code will need to be written to provide the additional functions talked about in the [design goals](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/wiki/Iteration-4%3A-Design/_edit#design-goals) section.
+
 ## Proposed software architecture
 
 ### Overview 
@@ -58,6 +62,10 @@ Although subject to change due to continuous setbacks that are out of our contro
 ### Hardware/software mapping
 
 ### Persisting data management
+
+Because of the self-contained nature of embedded systems, and the functionality of CAN communication not requiring it, there is no persisting data management that has been planned. Both boards will contain a hard-coded set of message identifiers that they can send onto the bus. 
+
+Including functionality for the embedded firmware to somehow communicate with an external database (if possible) is not within the scope of this project. That particular kind of functionality is also unlikely to help us reach any of our design goals.
 
 ### Access control and security
 
