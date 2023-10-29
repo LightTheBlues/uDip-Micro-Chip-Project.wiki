@@ -65,9 +65,13 @@ The demo code for the dsPIC33EV 5V CAN-LIN STARTER KIT does include CAN communic
 
 Because of the self-contained nature of embedded systems, and the functionality of CAN communication not requiring it, there is no persisting data management that has been planned. Both boards will contain a hard-coded set of message identifiers that they can send onto the bus. 
 
-Including functionality for the embedded firmware to somehow communicate with an external database (if possible) is not within the scope of this project. That particular kind of functionality is also unlikely to help us reach any of our design goals.
+Including functionality for the embedded firmware to somehow communicate with an external database (if possible) is not within the scope of this project. That particular kind of functionality is also unlikely to help us reach any of our design goals or benefit the system as a whole. It is more likely that such a functionality would decrease the efficiency.
 
 ### Access control and security
+
+Due to the nature of this project being mostly conceptual to what you would see in a traditional CAN bus network like inside of an automobile, there is no way to enforce any kind of access control or security of the firmware. The boards require power via connection to a computer, and the CAN communication can only be initiated by opening up the MPLAB X IDE and executing the code manually (to our current knowledge), so this gives any user direct access to every aspect of our firmware. If this is ignored, however, it is possible to make a very simple access control matrix that demonstrates what a user is able to do in terms of the on-board peripherals; this would be similar to the type of access that a driver would have while within an automotive system where their only access is to each in-car peripheral.
+
+
 
 ### Global software control
 
