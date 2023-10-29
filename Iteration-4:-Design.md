@@ -78,9 +78,9 @@ Due to the nature of this project being mostly conceptual to what you would see 
 ### Boundary conditions (Jun)
 On this project, initialising, finalising and error analysis includes:
 
-**Hardware**- Connecting the board to the computer with a data-transmit cable. Error analysis in Hardware includes testing with switches and touch CAN-LIN interacting with LED outputs and CAN Analyser signals.
+**Hardware** - Connecting the board to the computer with a data-transmit cable. Error analysis in Hardware includes testing with switches and touch CAN-LIN interacting with LED outputs and CAN Analyser signals.
 
-**Software**- Using MPLAB-X is primary aspect of software. With the program we can modify codes and implement them to the board. Error analysis in Software includes troubleshooting for failure of transmitting code to the board and modifying code based on the behaviour of the board as intended.
+**Software** - Using MPLAB-X is primary aspect of software. With the program we can modify codes and implement them to the board. Error analysis in Software includes troubleshooting for failure of transmitting code to the board and modifying code based on the behaviour of the board as intended.
 
 
 ### Subsystem services (Bryan)
