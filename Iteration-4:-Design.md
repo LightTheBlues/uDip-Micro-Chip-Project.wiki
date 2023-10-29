@@ -58,6 +58,8 @@ The demo code for the dsPIC33EV 5V CAN-LIN STARTER KIT does include CAN communic
 ### Overview (yeong)
 
 ### Subsystem decomposition (Leo)
+![Subsystem decomposition drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144831545/a868423d-f30c-4ef5-a13a-96e31b4ea260)
+
 
 ### Hardware/software mapping (Andrew)
 
