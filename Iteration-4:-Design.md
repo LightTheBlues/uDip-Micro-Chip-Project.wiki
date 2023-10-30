@@ -55,6 +55,14 @@ The demo code for the dsPIC33EV 5V CAN-LIN STARTER KIT does include CAN communic
 
 ### Overview (yeong)
 
+Firmware will be developed to make the dsPIC33C touch-CAN-LIN curiosity board compatible with CAN communication so that it can communicate on a network that includes the dsPIC33EV 5V CAN-LIN STARTER KIT and Microchip's CAN analyzer. Both boards will have similar firmware that allows for CAN communication but with some differences to account for different board peripherals and capabilities. Each device will be able to be connected and disconnected from the bus at any time, and messages will be able to be sent and received by all three devices. 
+
+A big component of the firmware will be its collision detection and error handling. Messages which are sent onto the bus at the same time by different devices will cause a collision, and arbitration must be performed by each device in order to determine which message will be sent onto the bus first. This will be done by comparing each device's hard coded message identifiers. Additionally, each device will have the capability of detecting when a message was not received correctly, and when another device may not be functioning properly. 
+
+For a more in-depth description of what our firmware will be doing, and the features that it includes, read the PDF associated with the "CAN explained by microchip" link in the [references ](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/wiki/Iteration-4:-Design#references) section above.
+
+Overall, the final product will give a general idea of how devices within a larger context, particularly in the context of an automobile, communicate. 
+
 ### Subsystem decomposition (Leo)
 ![Subsystem decomposition drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144831545/a868423d-f30c-4ef5-a13a-96e31b4ea260)
 
