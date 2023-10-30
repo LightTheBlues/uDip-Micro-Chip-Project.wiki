@@ -107,6 +107,12 @@ On this project, initialising, finalising and error analysis includes:
 **Bit Stuffing** - Bit stuffing is a technique used to maintain data integrity by inserting extra bits into the data stream when necessary to prevent long sequences of identical bits
 
 **Microchip Technology made IDE** - Integrated Development Environment - which is named for MPLAB-X.
+
+
+### Appendix. Project Plan
+![image](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/59a798fa-abfa-447b-866e-3f81f5f75e11)
+
+
 >
 >
 >
