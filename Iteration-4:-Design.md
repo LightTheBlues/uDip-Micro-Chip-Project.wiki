@@ -45,8 +45,6 @@ Although subject to change due to continuous setbacks that are out of our contro
 
 [CAN Explained by Microchip](https://cdn.discordapp.com/attachments/1151989946836598826/1158544599653044265/CAN_Explained.pdf?ex=651ca23d&is=651b50bd&hm=8cbb67b80234285d353981085a003666460c694f63891f8b060bc6ff9ea49cbe&)
 
-### Overview
-
 ## Current software architecture 
 
 Demo code for CAN communication is provided for the dsPIC33EV 5V CAN-LIN STARTER KIT is provided by Microchip. There is also demo code provided for the dsPIC33C Touch-CAN-LIN curiosity development board, but this does not include CAN communication. 
