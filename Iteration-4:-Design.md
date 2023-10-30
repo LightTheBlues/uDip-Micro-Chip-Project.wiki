@@ -60,6 +60,7 @@ The demo code for the dsPIC33EV 5V CAN-LIN STARTER KIT does include CAN communic
 
 
 ### Hardware/software mapping (Andrew)
+![Mapping](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/DepDiagram.png)
 
 ### Persisting data management (Andrew)
 
