@@ -84,10 +84,16 @@ Due to the nature of this project being mostly conceptual to what you would see 
 
 ### Global software control (yeong)
 
-### Boundary conditions (Jun)
-On this project, initialising, finalising and error analysis includes:
+Timing and synchronization are very important in the context of CAN communication. Because each device needs to be constantly monitoring the bus in order to determine when the bus is free and when a collision has occurred, they need to be synchronized to a similar clock so that they all read from the bus simultaneously. 
 
-**Hardware** - Connecting the board to the computer with a data-transmit cable. Error analysis in Hardware includes testing with switches and touch CAN-LIN interacting with LED outputs and CAN Analyser signals.
+Since each device needs to function independently from one another regardless if new devices are connected or disconnected from the bus, there cannot be a central clock that each device follows. Rather, the firmware within each device provides a function which allows them to continuously re-synchronize during communication. In particular, each device will attempt to re-synchronize at the moment it detects a new message on the bus. 
+
+So, if the firmware is implemented correctly, there should be no concern over synchronization because it will be handled automatically. Also, devices who somehow become in-synchronized will eventually lose privilege of the bus completely.  
+
+### Boundary conditions (Jun)
+On this project, initializing, finalizing and error analysis includes:
+
+**Hardware** - Connecting the board to the computer with a data-transmit cable. Error analysis in Hardware includes testing with switches and touch CAN-LIN interacting with LED outputs and CAN Analyzer signals.
 
 **Software** - Using MPLAB-X is primary aspect of software. With the program we can modify codes and implement them to the board. Error analysis in Software includes troubleshooting for failure of transmitting code to the board and modifying code based on the behaviour of the board as intended.
 
