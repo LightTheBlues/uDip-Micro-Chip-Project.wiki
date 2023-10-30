@@ -53,7 +53,7 @@ The demo code for the dsPIC33EV 5V CAN-LIN STARTER KIT does include CAN communic
 
 ## Proposed software architecture
 
-### Overview (yeong)
+### Overview
 
 Firmware will be developed to make the dsPIC33C touch-CAN-LIN curiosity board compatible with CAN communication so that it can communicate on a network that includes the dsPIC33EV 5V CAN-LIN STARTER KIT and Microchip's CAN analyzer. Both boards will have similar firmware that allows for CAN communication but with some differences to account for different board peripherals and capabilities. Each device will be able to be connected and disconnected from the bus at any time, and messages will be able to be sent and received by all three devices. 
 
@@ -63,14 +63,14 @@ For a more in-depth description of what our firmware will be doing, and the feat
 
 Overall, the final product will give a general idea of how devices within a larger context, particularly in the context of an automobile, communicate. 
 
-### Subsystem decomposition (Leo)
+### Subsystem decomposition
 ![Subsystem decomposition drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144831545/a868423d-f30c-4ef5-a13a-96e31b4ea260)
 
 
-### Hardware/software mapping (Andrew)
+### Hardware/software mapping
 ![Mapping](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/DepDiagram.png)
 
-### Persisting data management (Andrew)
+### Persisting data management
 
 Because of the self-contained nature of embedded systems, and the functionality of CAN communication not requiring it, there is no persisting data management that has been planned. Both boards will contain a hard-coded set of message identifiers that they can send onto the bus. 
 
@@ -82,7 +82,7 @@ Due to the nature of this project being mostly conceptual to what you would see 
 
 ![Access control matrix](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/Access%20Control.png)
 
-### Global software control (yeong)
+### Global software control
 
 Timing and synchronization are very important in the context of CAN communication. Because each device needs to be constantly monitoring the bus in order to determine when the bus is free and when a collision has occurred, they need to be synchronized to a similar clock so that they all read from the bus simultaneously. 
 
@@ -90,7 +90,7 @@ Since each device needs to function independently from one another regardless if
 
 So, if the firmware is implemented correctly, there should be no concern over synchronization because it will be handled automatically. Also, devices who somehow become in-synchronized will eventually lose privilege of the bus completely.  
 
-### Boundary conditions (Jun)
+### Boundary conditions
 On this project, initializing, finalizing and error analysis includes:
 
 **Hardware** - Connecting the board to the computer with a data-transmit cable. Error analysis in Hardware includes testing with switches and touch CAN-LIN interacting with LED outputs and CAN Analyzer signals.
@@ -98,11 +98,11 @@ On this project, initializing, finalizing and error analysis includes:
 **Software** - Using MPLAB-X is primary aspect of software. With the program we can modify codes and implement them to the board. Error analysis in Software includes troubleshooting for failure of transmitting code to the board and modifying code based on the behaviour of the board as intended.
 
 
-### Subsystem services (Bryan)
+### Subsystem services
 
 ![Services](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/Subsystem%20Services.png)
 
-### Glossary (Jun)
+### Glossary
 **CAN** - Stands for Control Area Network. These are small networks that allow devices to communicate through a single bus and without a central computer or server. Each device connected to the bus has equal privileges and can send messages onto the bus at anytime, which all devices will receive, but only some will process while the others will ignore it based on the message identifier.
 
 **(CAN) Arbitration** - Arbitration is the process of collision resolution that happens in a CAN network. When two messages are sent onto the bus at the same time, causing a collision, both of the message identifiers are compared and the one with the lower value will win arbitration and will "take over" the bus. The other device that lost arbitration will attempt again to transmit its message onto the bus.
