@@ -112,7 +112,7 @@ On this project, initialising, finalising and error analysis includes:
 ### Appendix. Project Plan
 ![image](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/59a798fa-abfa-447b-866e-3f81f5f75e11)
 
-
+Also an link to the RoadMap : [link](https://github.com/users/LightTheBlues/projects/9/views/2?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=60099593)
 >
 >
 >
