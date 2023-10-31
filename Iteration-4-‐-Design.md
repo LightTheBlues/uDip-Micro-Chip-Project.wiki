@@ -1,3 +1,11 @@
+# Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
+
+**Group members:**
+- Bryan Marquez
+- Zhi Yong Li
+- Yeongwoong Choi
+- SeungJun Ryu
+
 ## Introduction
 
 ### Purpose of the system
