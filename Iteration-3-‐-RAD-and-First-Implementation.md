@@ -16,6 +16,8 @@ Demonstrate control area network (CAN) communication via implementation of CAN f
 
 ### Scope Of The System
 
+The system is comprised of the CAN analyzer, the PIC33EV 5V CAN-LIN STARTER KIT, and the sPIC33C Touch-CAN-LIN curiosity development board connected together on a single common bus. Each device will be able to transmit and receive various messages on the bus, handle collisions, and filter messages based on their identification numbers.
+
 1) Message Transmission And Reception
 
 > * **Bit masking and filtering**: The project will implement the Bit masking and filtering mechanism into the dsPIC33C DSC board, ensure the transmitted bits  follows the correct operation within the CAN protocol.
