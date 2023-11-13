@@ -78,7 +78,7 @@ Overall, the final product will give a general idea of how devices within a larg
 
 
 ### Hardware/software mapping
-![Mapping](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/DepDiagram.png)
+![Mapping](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%205/HardWareMap.drawio.png)
 
 ### Persisting data management
 
