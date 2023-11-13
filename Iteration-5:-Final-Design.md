@@ -79,6 +79,7 @@ Overall, the final product will give a general idea of how devices within a larg
 
 ### Hardware/software mapping
 ![Mapping](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%205/HardWareMap.drawio.png)
+
 Each hardware node within a CAN network is capable of executing all subsystems concerned with the reception and transmission of CAN communication. Each node in our network also contains optional Application layers (peripherals) that can be modified pertaining to use case. The CAN analyzer also contains an Application layer (implemented via GUI) that has already came pre-installed onto the device.
 
 ### Persisting data management
