@@ -112,7 +112,8 @@ On this project, initializing, finalizing and error analysis includes:
 
 ### Subsystem services
 
-![Services](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/Subsystem%20Services.png)
+![Class Diagram drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/5bec9827-399f-4ff3-afa1-73be98dfb1d5)
+
 
 ### Glossary
 **CAN** - Stands for Control Area Network. These are small networks that allow devices to communicate through a single bus and without a central computer or server. Each device connected to the bus has equal privileges and can send messages onto the bus at anytime, which all devices will receive, but only some will process while the others will ignore it based on the message identifier.
