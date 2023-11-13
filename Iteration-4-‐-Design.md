@@ -5,7 +5,7 @@
 - Zhi Yong Li
 - Yeongwoong Choi
 - SeungJun Ryu
-- DiFranco Andrew
+- Andrew DiFranco
 
 ## Introduction
 
