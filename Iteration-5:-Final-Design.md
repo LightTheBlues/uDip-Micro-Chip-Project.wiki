@@ -73,7 +73,7 @@ For a more in-depth description of what our firmware will be doing, and the feat
 Overall, the final product will give a general idea of how devices within a larger context, particularly in the context of an automobile, communicate. 
 
 ### Subsystem decomposition
-![image](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/eb2c2305-cdc2-4496-86f8-c219f6146b72)
+![image](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/cbab0d30-e98f-4b74-b056-b5f4706328fe)
 
 
 
