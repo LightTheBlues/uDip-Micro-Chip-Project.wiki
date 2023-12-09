@@ -27,3 +27,9 @@ Microchip's MPLAB X IDE is needed to both load the code onto each board. It can 
 In order to make alterations and load code onto the hardware, the compiler needs to be downloaded and added to your computer's PATH environment variable. Like the IDE, the XC16 compiler can be found on [Microchip's page for MPLAB XC compilers](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers) for free. Just run the installer and follow the instructions. Microchip has also created their own [installation guide for the XC16 compiler](https://microchipdeveloper.com/xwiki/bin/view/software-tools/xc16/install/).
 
 ![XC16 Compiler](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-09%2009-42-29.png?raw=true)
+
+### CAN bus analyzer software
+
+Microchip has created their own CAN analyzer software which allows you to see messages on the bus being transmitted in real time. The software can be found at the bottom of Microchip's [CAN BUS ANALYZER TOOL page](https://www.microchip.com/en-us/development-tool/apgdt002).
+
+![Analyzer tool page](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-09%2009-57-59.png?raw=true)
