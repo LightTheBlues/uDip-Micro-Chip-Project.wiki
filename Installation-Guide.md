@@ -1,0 +1,29 @@
+
+# Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
+
+Team name: μdip [micro-dip] 
+
+Team members: Andrew DiFranco, Bryan Marquez, SeungJun Ryu, Yeongwoong Choi, Zhi Yong Li
+
+Course name: Software Engineering (CS 4306)
+
+
+## Brief project description
+
+The purpose of this project is to develop firmware for the dsPIC33C Touch-CAN-LIN curiosity development board which will allow it to communicate using CAN (control area network). The on-board peripherals will also be used to provide user interaction, where the user may change the state of various peripherals, such as the switches, buttons, and touch pads, to alter how messages are sent onto the bus.
+
+## Installation
+
+In order to utilize the software created in this project, there is some software and hardware that you need to have access to. The software is available for free and can be downloaded through Microchip's website. The hardware will need to be obtained through other means, however. 
+
+### MPLAB® X Integrated Development Environment (IDE)
+
+Microchip's MPLAB X IDE is needed to both load the code onto each board. It can be found at on [Microchip's page for MPLAB X IDE](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/UserGuides/dsPIC33C-Touch-CAN-LIN-Development-Board-Users-Guide-DS70005531.pdf) for free. Just run the installer and follow the instructions.
+
+![MPLAB X Download Page](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-09%2009-20-44.png?raw=true)
+
+### MPLAB XC16 Compiler
+
+In order to make alterations and load code onto the hardware, the compiler needs to be downloaded and added to your computer's PATH environment variable. Like the IDE, the XC16 compiler can be found on [Microchip's page for MPLAB XC compilers](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers) for free. Just run the installer and follow the instructions. Microchip has also created their own [installation guide for the XC16 compiler](https://microchipdeveloper.com/xwiki/bin/view/software-tools/xc16/install/).
+
+![XC16 Compiler](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-09%2009-42-29.png?raw=true)
