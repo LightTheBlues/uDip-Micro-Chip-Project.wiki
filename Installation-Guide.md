@@ -42,3 +42,5 @@ The necessary physical components required to set up the demonstration includes:
 * A DB9 serial splitter (1M 2F)
 * dsPIC33C Touch-CAN-LIN curiosity development board
 * dsPIC33EV 5V CAN-LIN starter kit
+
+### Setting up the demonstration
