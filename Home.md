@@ -1,8 +1,8 @@
-# Welcome to the uDip-Micro-Chip-Project wiki!
+## Brief project description
 
 The purpose of this project is to develop firmware for the dsPIC33C Touch-CAN-LIN curiosity development board which will allow it to communicate using CAN (control area network). Although some pre-written code developed by Microchip does already exist, the code does not make use of the dsPIC33CK1024MP710 digital signal controller's CAN capabilities. 
 
-### What is CAN?
+## What is CAN?
 
 CAN (control area network) is a communication protocol that is used to handle the transmission of data between multiple nodes that all share a common bus. Each node has equal access to the bus and can transmit messages asynchronously whenever they have data that may be important elsewhere. This transmission is done in a broadcast manner, which means that all other nodes connected to the bus will receive the message, and will communicate that they have received said message. The broadcast method of communication creates reduced overhead in communication when compared to other communication protocols that use point-to-point communication, and also is more efficient in scenarios where the data needs to be received by multiple nodes. 
 
