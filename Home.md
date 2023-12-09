@@ -11,7 +11,7 @@ To handle cases where multiple nodes are attempting to transmit data onto the bu
 Adding to the verbosity of CAN, it also contains methods of handling nodes that are not functioning correctly. Sometimes, a malfunctioning node may either transmit a corrupted message that does not follow standard message format, or it may receive messages incorrectly. To prevent these nodes from slowing down the bus or stopping it entirely, CAN incorporates error detection and fault confinement mechanisms. Malformed messages are identified through error-checking processes such as cyclic redundancy checks (CRC), allowing the system to detect transmission errors. In the event of a malfunctioning node, CAN employs error flags to notify other nodes about the issue without disrupting the entire network. Furthermore, error counters are utilized to keep track of the number of errors, enabling the system to take proactive measures, such as isolating the faulty node or triggering error-handling routines. This robust error-handling capability enhances the overall reliability and fault tolerance of the CAN communication protocol.
 
 > The previous description of CAN is provided at a high level and does not explain every intricacy of the protocol. There are some aspects of 
-> CAN which are handled automatically by the CAN transceivers found on Microchip's dsPIC microcontrollers, and cannot be understood even when 
+> CAN which are handled automatically by the CAN modules found on Microchip's dsPIC microcontrollers, and cannot be understood even when 
 > analyzing the code included in this project. You can learn more about CAN intricacies at the following links:
 > 
 > The [CAN bus Wikipedia page](https://en.wikipedia.org/wiki/CAN_bus)
