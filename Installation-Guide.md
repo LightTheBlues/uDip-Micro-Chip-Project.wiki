@@ -33,3 +33,12 @@ In order to make alterations and load code onto the hardware, the compiler needs
 Microchip has created their own CAN analyzer software which allows you to see messages on the bus being transmitted in real time. The software can be found at the bottom of Microchip's [CAN BUS ANALYZER TOOL page](https://www.microchip.com/en-us/development-tool/apgdt002).
 
 ![Analyzer tool page](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-09%2009-57-59.png?raw=true)
+
+### Physical hardware requirements 
+
+The necessary physical components required to set up the demonstration includes:
+* 1 USB Micro-B connector cable 
+* 2 USB A to mini-B cables
+* A DB9 serial splitter (1M 2F)
+* dsPIC33C Touch-CAN-LIN curiosity development board
+* dsPIC33EV 5V CAN-LIN starter kit
