@@ -1,3 +1,12 @@
+
+# Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
+
+Team name: μdip [micro-dip] 
+
+Team members: Andrew DiFranco, Bryan Marquez, SeungJun Ryu, Yeongwoong Choi, Zhi Yong Li
+
+Course name: Software Engineering (CS 4306)
+
 ## Brief project description
 
 The purpose of this project is to develop firmware for the dsPIC33C Touch-CAN-LIN curiosity development board which will allow it to communicate using CAN (control area network). Although some pre-written code developed by Microchip does already exist, the code does not make use of the dsPIC33CK1024MP710 digital signal controller's CAN capabilities. 
