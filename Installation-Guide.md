@@ -44,3 +44,5 @@ The necessary physical components required to set up the demonstration includes:
 * dsPIC33EV 5V CAN-LIN starter kit
 
 ### Setting up the demonstration
+
+The first thing that should be done before the demonstration is functional is loading both the dsPIC33C Touch-CAN-LIN curiosity development board and the dsPIC33EV 5V CAN-LIN starter kit with their necessary code. The code for both of these boards can be found on the main repository inside of the code folder. Within this folder you will find two downloadable MPLAB projects labeled for both of the boards.
