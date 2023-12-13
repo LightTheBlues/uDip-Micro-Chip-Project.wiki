@@ -47,7 +47,7 @@ The necessary physical components required to set up the demonstration includes:
 
 ### Setting up the demonstration
 
-The first thing that should be done before the demonstration is functional is loading both the dsPIC33C Touch-CAN-LIN curiosity development board and the dsPIC33EV 5V CAN-LIN starter kit with their necessary code. The code for both of these boards can be found on the main repository inside of the code folder. Within this folder you will find two downloadable MPLAB projects labeled for both of the boards.
+The first thing that should be done before the demonstration is functional is loading both the dsPIC33C Touch-CAN-LIN curiosity development board and the dsPIC33EV 5V CAN-LIN starter kit with their necessary code. The code for both of these boards can be found in the main repository inside of the code folder. Within this folder you will find two downloadable MPLAB projects labeled for both of the boards.
 
 > Placeholder for picture files
 
@@ -55,7 +55,7 @@ After both projects have been downloaded, open MPLAB X IDE and load one of the p
 
 ![OpenProjSC](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/OpenProjectSC.png?raw=true)
 
-Once the project has been opened, plug the respective board into your computer using either the USB Micro-B connector cable (for the curiosity) or one of the USB A to mini-B cables (for the starter kit). The code can now be loaded onto the board using the "Make and Program Device" tool in the toolbar.
+Once the project has been opened, plug the respective board into your computer using either the USB Micro-B connector cable (for the curiosity) or one of the USB A to mini-B cables (for the starter kit). The code can now be loaded onto the board using the "Make and Program Device" tool in the toolbar. To signify that the code was successfully loaded, both boards will temporarily display flashing lights.
 
 ![Make&Program](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-13%2010-46-40.png?raw=true)
 
