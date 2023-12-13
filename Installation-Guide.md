@@ -1,6 +1,8 @@
 
 # Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
 
+Author of Installation Guide: Bryan M.
+
 Team name: μdip [micro-dip] 
 
 Team members: Andrew DiFranco, Bryan Marquez, SeungJun Ryu, Yeongwoong Choi, Zhi Yong Li
@@ -59,6 +61,34 @@ Once the project has been opened, plug the respective board into your computer u
 
 > **Note**:
 >
-> Although MPLAB X IDE is supposed to automatically detect and set a new device to work with the current project, this is not always the case, and the "Make and Program Device" tool will be grayed out. Sometimes you will need to manually set which tool is connected. To do this simply navigate to File > Project Properties. The Project Properties window will open and you will see a drop down menu for "Connected Hardware Tool". Click the drop down arrow and select the device that you previously connected to the computer. This should now allow you to load code onto the device.
+> Although MPLAB X IDE is supposed to automatically detect and set a new device to work with the current project, this is not always the case, and the "Make and Program Device" tool will be grayed out. Sometimes you will need to manually set which tool is connected. To do this simply navigate to File > Project Properties. The Project Properties window will open and you will see a drop down menu for "Connected Hardware Tool". Click the drop down arrow and select the device that you previously connected to the computer. This should now allow you to load code onto the device. **If for some reason the device is not detected, try reloading the IDE. If that does not work then there may be an issue with the cable you are using.**
 >
 > ![ProjectProperties](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-13%2011-01-50.png?raw=true)
+
+Now that both boards have their respective code loaded onto them, you can begin assembling the demonstration using all of the physical components that were previously mentioned in this installation guide. 
+1) Start by connecting the CAN analyzer to your computer using one of the USB A to mini-B cables.
+2) Connect the male connector of the serial splitter to the CAN analyzer, and both of the female connectors into each of the boards.
+3) With the cables that you used to load the code onto both of the boards, connect the boards into any available USB port to supply power. They do not need to be connected to the same computer used to load them with code; any functioning USB port will work.
+
+![CompleteSetup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/PXL_20231212_215333395~2.jpg?raw=true)
+
+
+4) Open the CAN analyzer software...
+
+> Placeholder for CAN analyzer software image
+
+
+
+
+
+
+
+
+
+
+### *Demonstration Development Credits*
+
+| Module / Program | Author |
+| ---------------- | ------ |
+| Curiosity board code | Bryan M. |
+| Website / database | Andrew D, YeongWoong C, Leo (Zhi) Y. |
