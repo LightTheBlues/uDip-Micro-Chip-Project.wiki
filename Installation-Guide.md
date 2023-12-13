@@ -90,5 +90,5 @@ Now that both boards have their respective code loaded onto them, you can begin 
 
 | Module / Program | Author |
 | ---------------- | ------ |
-| Curiosity board code | Bryan M. |
-| Website / database | Andrew D, YeongWoong C, Leo (Zhi) Y. |
+| Curiosity board code | Bryan M. & Leo (Zhi) Y. |
+| Website / database | Andrew D, YeongWoong C, & Leo (Zhi) Y. |
