@@ -49,6 +49,16 @@ The first thing that should be done before the demonstration is functional is lo
 
 > Placeholder for picture files
 
-After both projects have been downloaded, open MPLAB X IDE and load one of the projects for either the dsPIC33EV 5V CAN-LIN starter kit or dsPIC33C Touch-CAN-LIN curiosity development board. This can be done by clicking the "Open project" tool at the top left of the IDE and navigating to where the projects were stored.
+After both projects have been downloaded, open MPLAB X IDE and load one of the projects for either the dsPIC33EV 5V CAN-LIN starter kit or dsPIC33C Touch-CAN-LIN curiosity development board. This can be done by clicking the "Open Project" tool located at the far left of the toolbar and navigating to where the projects were stored.
 
 ![OpenProjSC](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/OpenProjectSC.png?raw=true)
+
+Once the project has been opened, plug the respective board into your computer using either the USB Micro-B connector cable (for the curiosity) or one of the USB A to mini-B cables (for the starter kit). The code can now be loaded onto the board using the "Make and Program Device" tool in the toolbar.
+
+![Make&Program](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-13%2010-46-40.png?raw=true)
+
+> **Note**
+>
+>Although MPLAB X IDE is supposed to automatically detect and set a new device to work with the current project, this is not always the case, >and the "Make and Program Device" tool will be greyed out. Sometimes you will need to manually set which tool is connected. To do this simply >navigate to File > Project Properties. The Project Properties window will open and you will see a drop down menu for "Connected Hardware >Tool". Click the drop down arrow and select the device that you previously connected to the computer. This should now allow you to load code >onto the device.
+>
+> ![ProjectProperties](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-13%2011-01-50.png?raw=true)
