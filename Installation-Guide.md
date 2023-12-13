@@ -80,6 +80,9 @@ Now that both boards have their respective code loaded onto them, you can begin 
 
 ![CanAnPic](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/raw/main/Pictures/Snipaste_2023-12-13_15-58-31.webp)
 
+> Note:
+>
+> Make sure that you click "Set" to save the configurations.
 
 
 
