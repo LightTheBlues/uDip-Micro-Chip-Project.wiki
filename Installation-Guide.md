@@ -73,9 +73,12 @@ Now that both boards have their respective code loaded onto them, you can begin 
 ![CompleteSetup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/PXL_20231212_215333395~2.jpg?raw=true)
 
 
-4) Open the CAN analyzer software...
+4) Open the CAN analyzer software to begin setting up the message capturing. Go to Setup > Hardware Setup and input the following configurations:
+     - CAN Bitrate Control - 250 Kbps
+     - CAN Mode Control - Normal Mode 
+     - Bus Termination Control - ON
 
-> Placeholder for CAN analyzer software image
+![CanAnPic](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/raw/main/Pictures/Snipaste_2023-12-13_15-58-31.webp)
 
 
 
