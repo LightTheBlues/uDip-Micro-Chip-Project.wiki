@@ -57,7 +57,7 @@ Once the project has been opened, plug the respective board into your computer u
 
 ![Make&Program](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-13%2010-46-40.png?raw=true)
 
-> **Note**
+> **Note**:
 >
 > Although MPLAB X IDE is supposed to automatically detect and set a new device to work with the current project, this is not always the case, and the "Make and Program Device" tool will be grayed out. Sometimes you will need to manually set which tool is connected. To do this simply navigate to File > Project Properties. The Project Properties window will open and you will see a drop down menu for "Connected Hardware Tool". Click the drop down arrow and select the device that you previously connected to the computer. This should now allow you to load code onto the device.
 >
