@@ -86,9 +86,11 @@ Now that both boards have their respective code loaded onto them, you can begin 
 
 
 
+## Hosting Website & Receive the Data 
 
-
-
+>
+We allow the user to download and host the website locally, first user has to download download [XAMPP](https://www.apachefriends.org/download.html)
+![XAMPP Download](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/d40f36b2-e683-4171-9748-1152abf1147a)
 
 
 
