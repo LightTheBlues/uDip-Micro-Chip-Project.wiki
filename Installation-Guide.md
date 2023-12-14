@@ -96,9 +96,9 @@ XAMPP is a free and open-source cross-platform web server solution stack that in
 
 ![XAMPP Download](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3f0e722c-5b45-4f7e-bd2f-dc6a28efaa37)
 
-More help on the installation: https://www.apachefriends.org/faq_windows.html
+For more help on the installation: https://www.apachefriends.org/faq_windows.html
 
-## Files that's require for hosting
+## Files that are required for hosting
  
 The necessary files required to set up the XAMPP includes:
 * [All PNGs](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/tree/main/code/Final%20Website)
@@ -108,14 +108,14 @@ The necessary files required to set up the XAMPP includes:
 * [testing.html](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/code/Final%20Website/testing.html)
 * [toggleMenu.js](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/code/Final%20Website/toggleMenu.js)
 
-## Setting up the XAMPP
+## Setting up XAMPP
 
 1. In the directory path of your XAMPP folder (e.g., C:\xampp).
 2. Open the "htdocs" folder within the directory (e.g., C:\xampp\htdocs).
 3. Create a new folder and name it "php_program." Move to this directory (C:\xampp\htdocs\php_program).
 4. Transfer all the downloaded files, as instructed earlier, to the "php_program" directory.
 
-Next, back to the XAMPP folder. Locate and run "xampp-controller.exe". If it doesn't run correctly, try executing it as an administrator to avoid any permission issues.
+Next, go back to the XAMPP folder. Locate and run "xampp-controller.exe". If it doesn't run correctly, try executing it as an administrator to avoid any permission issues.
 
 ![XAMPP controller](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/78fbed92-6339-4eaa-b250-ed5c3edb3efe)
 
