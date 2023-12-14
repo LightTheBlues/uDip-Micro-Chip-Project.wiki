@@ -89,8 +89,13 @@ Now that both boards have their respective code loaded onto them, you can begin 
 ## Hosting Website & Receive the Data 
 
 >
-We allow the user to download and host the website locally, first user has to download download [XAMPP](https://www.apachefriends.org/download.html)
-![XAMPP Download](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/d40f36b2-e683-4171-9748-1152abf1147a)
+>
+
+In order to host the website locally, first you need to download [XAMPP](https://www.apachefriends.org/download.html)
+
+XAMPP is a free and open-source cross-platform web server solution stack that includes the Apache HTTP Server, MariaDB database, and interpreters for scripting languages such as PHP and Perl.
+
+![XAMPP Download](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3f0e722c-5b45-4f7e-bd2f-dc6a28efaa37)
 
 
 
@@ -99,4 +104,6 @@ We allow the user to download and host the website locally, first user has to do
 | Module / Program | Author |
 | ---------------- | ------ |
 | Curiosity board code | Bryan M. & Leo (Zhi) Y. |
-| Website / database | Andrew D, YeongWoong C, & Leo (Zhi) Y. |
+| Website / data
+
+base | Andrew D, YeongWoong C, & Leo (Zhi) Y. |
