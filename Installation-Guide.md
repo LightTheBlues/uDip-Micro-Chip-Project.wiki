@@ -90,12 +90,27 @@ Now that both boards have their respective code loaded onto them, you can begin 
 
 >
 >
-
 In order to host the website locally, first you need to download [XAMPP](https://www.apachefriends.org/download.html)
 
 XAMPP is a free and open-source cross-platform web server solution stack that includes the Apache HTTP Server, MariaDB database, and interpreters for scripting languages such as PHP and Perl.
 
 ![XAMPP Download](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/3f0e722c-5b45-4f7e-bd2f-dc6a28efaa37)
+
+More help on the installation: https://www.apachefriends.org/faq_windows.html
+
+## Files that's require for hosting
+ 
+The necessary files required to set up the XAMPP includes:
+* [All PNGs](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/tree/main/code/Final%20Website)
+* [micro.html](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/code/Final%20Website/micro.html)
+* [start_now.php](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/code/Final%20Website/start_now.php)
+* [styles.css](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/code/Final%20Website/styles.css)
+* [testing.html](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/code/Final%20Website/testing.html)
+* [toggleMenu.js](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/code/Final%20Website/toggleMenu.js)
+
+## Setting up the XAMPP
+
+
 
 
 
