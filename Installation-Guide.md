@@ -133,6 +133,5 @@ Now, go to http://localhost/php_program/micro.html. If you followed the previous
 | Module / Program | Author |
 | ---------------- | ------ |
 | Curiosity board code | Bryan M. & Leo (Zhi) Y. |
-| Website / data
+| Website / database | Andrew D, YeongWoong C, & Leo (Zhi) Y. |
 
-base | Andrew D, YeongWoong C, & Leo (Zhi) Y. |
