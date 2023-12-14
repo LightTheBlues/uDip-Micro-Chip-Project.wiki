@@ -110,7 +110,21 @@ The necessary files required to set up the XAMPP includes:
 
 ## Setting up the XAMPP
 
+1. In the directory path of your XAMPP folder (e.g., C:\xampp).
+2. Open the "htdocs" folder within the directory (e.g., C:\xampp\htdocs).
+3. Create a new folder and name it "php_program." Move to this directory (C:\xampp\htdocs\php_program).
+4. Transfer all the downloaded files, as instructed earlier, to the "php_program" directory.
 
+Next, back to the XAMPP folder. Locate and run "xampp-controller.exe". If it doesn't run correctly, try executing it as an administrator to avoid any permission issues.
+
+![XAMPP controller](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/78fbed92-6339-4eaa-b250-ed5c3edb3efe)
+
+Next, click "Start" for both the "Apache" and "MySQL" modules.
+
+
+![XAMPP Start](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/283567dd-df4f-4f21-8ba6-8d889fc931f0)
+
+Now, go to http://localhost/php_program/micro.html. If you followed the previous instructions correctly, you should now see the website hosted locally on your computer.
 
 
 
