@@ -150,8 +150,9 @@ The resulting network will consist of three nodes: the dsPIC33C Touch-CAN-LIN cu
           > The function of CAN communication will never come to completion unless turned off.
 
 - Use Case Model
+![Use Case Model](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/d42cf59b-ea8c-4ee5-a8b8-6ba8f20b035d)
 
-![New Diagram](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%203/Use%20Case%20SC.png)
+
 
 - Object model
 
