@@ -31,13 +31,15 @@ Everything should look like this before we set up the software:
 ![setup2](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setupsoft2.png) <br>
 ![setup3](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setup3.png)<br>
 ![enable](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/EnableFile.png)<br>
-<br>At this point, the board should be automatically set in “Receive” mode and should be pushing messages onto the bus. Check this my clicking tools -> Rolling trace to see CAN bus activity. <br>
+<br>At this point, the board should be automatically set in “Transmit” mode and should be pushing messages onto the bus. Check this my clicking tools -> Rolling trace to see CAN bus activity. <br>
 4. To transmit messages onto the bus, set the Starter kit to “Receive Mode” By holding the Master Clear button (center of the device) along with any of the three other buttons until lights start flashing. You are now in Receive Mode. To go back to Transmit Mode (just press the Master Clear button once). Now Access tools and select “Transmit”.<br>
 ![transmit](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/transmit.png) <br>
 5. Enter in valid values for ID, DLC, DATS, PERIOD, and REPEAT. If you want to have an address of 123, send four data buffers to the bus, in 100msec intervals to be repeated twice, you would fill out values like so: 123, 4, 1, 1, 1, 1, 100, 2. Then click send. <br>
 ![transmit](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/TransmitData.png) <br>
 
 ## Analyzing Results
+> You have to put the .CAN file in the C:XAMPP/htdocs/php_program/ folder.
+
 1. While data is still being sent to the bus, open up micro.html and click on the menu, then click start now <br>
 ![menu](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/menu.png)
 2. Click the start button and wait 15 seconds for results to begin to generate <br>
