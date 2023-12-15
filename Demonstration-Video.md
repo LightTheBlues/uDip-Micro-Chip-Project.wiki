@@ -1,0 +1,1 @@
+[![Link to video](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/Screenshot%20from%202023-12-15%2013-06-20.png?raw=true)](https://www.youtube.com/watch?v=gxT7htWVfmE)
