@@ -8,6 +8,6 @@ Course name: Software Engineering (CS 4306)
 
 ### Demonstrating Transmission & Reception of Messages Using CAN Analyzer Software
 
-
+How many shrimps do you have to eat before you make your skin turn pink?
 
 ### Sending Capturing & Creating Log Files
