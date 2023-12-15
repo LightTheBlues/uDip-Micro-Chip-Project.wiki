@@ -16,8 +16,8 @@ This is a step-by-step guide that instructs the user on how to set up an environ
 3. Connect both the Analyze and Starter Kit to each other with the DB-9 Port <br>
 Everything should look like this before we set up the software:
 
-![hardwaresetup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/hardsetup.jpg)
-![analyzer](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/analyzer.jpg)
+![hardwaresetup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/7059b9b5-7bb9-4dbb-b184-7db9dcbba466)
+![Analyzer Setup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/9c24db23-7a59-4408-8a8d-339a19858d46)
 
 ## Set-up: Digital Environment
 1. Access our groups github (https://github.com/LightTheBlues/uDip-Micro-Chip-Project) and access our code folder -> Final Website folder <br>
