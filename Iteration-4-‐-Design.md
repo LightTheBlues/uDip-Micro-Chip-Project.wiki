@@ -6,6 +6,7 @@
 - Yeongwoong Choi
 - SeungJun Ryu
 - Andrew DiFranco
+
 # System Design Document (SDD)
 ## Introduction
 
