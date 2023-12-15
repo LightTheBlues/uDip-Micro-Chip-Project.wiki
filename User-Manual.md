@@ -4,7 +4,7 @@ This is a step-by-step guide that instructs the user on how to set up an environ
 ## Necessary Components
 
 ## Set-up: Hardware Environment
-![hardwaresetup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/analyzer.jpg)
+![hardwaresetup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/hardsetup.jpg)
 ![analyzer](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/analyzer.jpg)
 
 ## Set-up: Digital Environment
