@@ -20,7 +20,11 @@ Everything should look like this before we set up the software:
 ![analyzer](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/analyzer.jpg)
 
 ## Set-up: Digital Environment
-
+![setup1](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setupSoft1.png)
+![setup2](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setupsoft2.png)
+![setup3](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setup3.png)
+![enable](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/EnableFile.png)
+![transmit](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/TransmitData.png)
 ### Downloading CAN Bus Analyzing Software
 
 ## Analyzing Results
