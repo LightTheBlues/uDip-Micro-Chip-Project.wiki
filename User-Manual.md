@@ -13,7 +13,7 @@ This is a step-by-step guide that instructs the user on how to set up an environ
 ## Set-up: Hardware Environment
 1. Connect the Analyzer to your local device
 2. Connect the Start Kit to any power source via the USB-type B
-3. Connect both the Analyze and Starter Kit to each other with the DB-9 Port \n
+3. Connect both the Analyze and Starter Kit to each other with the DB-9 Port <br>
 Everything should look like this before we set up the software:
 
 ![hardwaresetup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/hardsetup.jpg)
