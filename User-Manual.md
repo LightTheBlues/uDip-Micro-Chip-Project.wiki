@@ -24,6 +24,7 @@ Everything should look like this before we set up the software:
 ![setup2](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setupsoft2.png)
 ![setup3](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setup3.png)
 ![enable](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/EnableFile.png)
+![transmit](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/transmit.png)
 ![transmit](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/TransmitData.png)
 ### Downloading CAN Bus Analyzing Software
 
