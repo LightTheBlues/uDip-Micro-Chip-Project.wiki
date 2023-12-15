@@ -20,14 +20,24 @@ Everything should look like this before we set up the software:
 ![analyzer](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/analyzer.jpg)
 
 ## Set-up: Digital Environment
+1. Access our groups github (https://github.com/LightTheBlues/uDip-Micro-Chip-Project) and access our code folder -> Final Website folder
+2. Download every html/ png/ js/ php script in their and make sure they are located within the same directory on your local device
+3. Download XAMMP (or any other php hosting app of your choice) and enable it to host micro.html. Open micro.html to ensure it is live and every link can be accessed
+### Downloading CAN Bus Analyzing Software
+1. Navigate to this website: (https://www.microchip.com/en-us/development-tool/apgdt002) and locate the install package for the analyzer.
+2. Once the software is installed, open it and navigate to Setup
 ![setup1](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setupSoft1.png)
+3. Click “Log File Setup” and click “Browse”. Set a file path to the same directory your github scripts are located in. Ensure to Enable log file.
 ![setup2](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setupsoft2.png)
 ![setup3](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/setup3.png)
 ![enable](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/EnableFile.png)
+At this point, the board should be automatically set in “Receive” mode and should be pushing messages onto the bus. Check this my clicking tools -> Rolling trace to see CAN bus activity.
+4. To transmit messages onto the bus, set the Starter kit to “Receive Mode” By holding the Master Clear button (center of the device) along with any of the three other buttons until lights start flashing. You are now in Receive Mode. To go back to Transmit Mode (just press the Master Clear button once). Now Access tools and select “Transmit”.
 ![transmit](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/transmit.png)
+5. Enter in valid values for ID, DLC, DATS, PERIOD, and REPEAT. If you want to have an address of 123, send four data buffers to the bus, in 100msec intervals to be repeated twice, you would fill out values like so: 123, 4, 1, 1, 1, 1, 100, 2. Then click send.
 ![transmit](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/TransmitData.png)
 ### Downloading CAN Bus Analyzing Software
+
+## Analyzing Results
 ![menu](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/menu.png)
 ![results](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/CANANA.png)
-## Analyzing Results
-
