@@ -2,6 +2,13 @@
 This is a step-by-step guide that instructs the user on how to set up an environment for our website, how to use it, and how to interpret results. By the end, a user should be able to analyze CAN2.0 communication between the Starter Kit and the CAN analyzer.
 
 ## Necessary Components
+* HTML/PHP Docs found in Github
+* Starter Kit Evaluation Module
+* DB-9 Port
+* USB-type B
+* CAN Bus Analyzer
+* Microchip CAN Bus Analyzer software
+* Any php local hosting app (XAMPP recommended)
 
 ## Set-up: Hardware Environment
 ![hardwaresetup](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Pictures/hardsetup.jpg)
