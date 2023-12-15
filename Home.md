@@ -5,7 +5,12 @@ Team name: μdip [micro-dip]
 
 Team members: Andrew DiFranco, Bryan Marquez, SeungJun Ryu, Yeongwoong Choi, Zhi Yong Li
 
+University : Angelo State University 
+
+Semester : Fall 2023
+
 Course name: Software Engineering (CS 4306)
+
 
 ## Brief project description
 
@@ -26,3 +31,12 @@ Adding to the verbosity of CAN, it also contains methods of handling nodes that 
 > The [CAN bus Wikipedia page](https://en.wikipedia.org/wiki/CAN_bus)
 >
 > Microchip University's [CAN and CAN FD Protocol and Physical Layer Basics course](https://mu.microchip.com/understanding-the-can-fd-protocol)
+
+# Quick Link Overview for Our Project
+  RAD: [RAD and First Implementation](https://github.com/edogdu/software-engineering-course/wiki/Iteration-3:-RAD-and-First-Implementation)
+
+  SSD: [System Design Document (SDD)](https://github.com/edogdu/software-engineering-course/wiki/Iteration-4:-Design)
+
+  Installation: [Installation Guide](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/wiki/Installation-Guide)
+
+  User Manual: [User Manual pages](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/wiki/User-Manual) 
