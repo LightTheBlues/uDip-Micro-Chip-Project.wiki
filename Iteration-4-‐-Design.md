@@ -7,7 +7,6 @@
 - SeungJun Ryu
 - Andrew DiFranco
 
-# System Design Document (SDD)
 ## Introduction
 
 ### Purpose of the system
@@ -74,11 +73,14 @@ For a more in-depth description of what our firmware will be doing, and the feat
 Overall, the final product will give a general idea of how devices within a larger context, particularly in the context of an automobile, communicate. 
 
 ### Subsystem decomposition
-![Subsystem decomposition drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144831545/a868423d-f30c-4ef5-a13a-96e31b4ea260)
+![image](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/cbab0d30-e98f-4b74-b056-b5f4706328fe)
+
 
 
 ### Hardware/software mapping
-![Mapping](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/DepDiagram.png)
+![Mapping](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%205/HardWareMap.drawio.png)
+
+Each hardware node within a CAN network is capable of executing all subsystems concerned with the reception and transmission of CAN communication. Each node in our network also contains optional Application layers (peripherals) that can be modified pertaining to use case. The CAN analyzer also contains an Application layer (implemented via GUI) that has already came pre-installed onto the device.
 
 ### Persisting data management
 
@@ -110,7 +112,8 @@ On this project, initializing, finalizing and error analysis includes:
 
 ### Subsystem services
 
-![Services](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/blob/main/Iteration%204/Subsystem%20Services.png)
+![Class Diagram drawio](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/5bec9827-399f-4ff3-afa1-73be98dfb1d5)
+
 
 ### Glossary
 **CAN** - Stands for Control Area Network. These are small networks that allow devices to communicate through a single bus and without a central computer or server. Each device connected to the bus has equal privileges and can send messages onto the bus at anytime, which all devices will receive, but only some will process while the others will ignore it based on the message identifier.
@@ -141,8 +144,3 @@ Also an link to the RoadMap : [link](https://github.com/users/LightTheBlues/proj
 >
 >
 >
-
-
-
-
-
