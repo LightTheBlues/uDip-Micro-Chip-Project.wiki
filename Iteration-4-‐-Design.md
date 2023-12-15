@@ -136,6 +136,21 @@ On this project, initializing, finalizing and error analysis includes:
 
 **Microchip Technology made IDE** - Integrated Development Environment - which is named for MPLAB-X.
 
+### Code Structure 
+
+Website & Data Record: Andrew DiFranco, Yeongwoong Choi, Zhi Yong Li
+
+> This includes a home page and an introduction to our project, primarily using HTML, CSS, and JavaScript.
+
+> The CAN Bus Data Stream page was fully created by Andrew DiFranco. It incorporates PHP code for data recording, as well as HTML and CSS for the presentation.
+
+![image](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/6debecb5-42bd-4123-9f1e-56aecdad6f87)
+
+CAN Programmming: Bryan Marquez, Zhi Yong Li
+
+> This is our attempt to implement the CAN protocol on the dsPIC33C Digital Signal Controller (DSC). Please note that this is not a finished product, and the major issues we encountered include incorrect timing and incorrect data assignment.
+
+![image](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/854572ee-c666-4ec9-adda-82ee484e0aec)
 
 ### Appendix. Project Plan
 ![image](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/assets/144945400/59a798fa-abfa-447b-866e-3f81f5f75e11)
