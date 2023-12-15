@@ -1,8 +1,6 @@
 
 # Prototyping of applications requiring CAN/CAN-FD on dsPIC33C Digital Signal Controller (DSC)
 
-Author of Installation Guide: Bryan M. Zhi Yong L.
-
 Team name: μdip [micro-dip] 
 
 Team members: Andrew DiFranco, Bryan Marquez, SeungJun Ryu, Yeongwoong Choi, Zhi Yong Li
